@@ -1,0 +1,879 @@
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+<script>
+	const teachersTimetables = {
+		APRILE: [
+			["3S", "5S", "", "", "", ""],
+			["3S", "", "4S", "", "4O", "5O"],
+			["3S", "5O", "4O", "", "", ""],
+			["5S", "4S", "4O", "3O", "3O", ""],
+			["", "3O", "5S", "", "5O", "4S", "", ""],
+		],
+		ARENA: [
+			["", "", "1S", "2D", "1I", "1I"],
+			["", "", "1S", "1I", "2D", "2D"],
+			["", "", "", "2D", "1S", "1S"],
+			["1I", "1I", "1S", "", "2D", "2D"],
+			["2D", "", "1I", "1I", "", "", "", ""],
+		],
+		BAIOCCHI: [
+			["3B", "", "D", "4B", "3C", "4C"],
+			["", "4C", "5B", "", "", ""],
+			["", "", "", "1I", "2B", "3C"],
+			["4B", "D", "", "", "", ""],
+			["5B", "1I", "D", "D", "2B", "3B", "", ""],
+		],
+		BARBATO: [
+			["", "", "5B", "1O", "2C", "2I"],
+			["", "2C", "D", "1O", "1B", "2I"],
+			["", "", "2C", "D", "5B", ""],
+			["5B", "1O", "1B", "", "2I", ""],
+			["", "", "", "", "2I", "1B", "", ""],
+		],
+		BATELLI: [
+			["5L", "4I", "3B", "", "", ""],
+			["", "", "", "4I", "5I", "5L"],
+			["5I", "", "5L", "5L", "3B", "3B"],
+			["", "", "", "", "4I", "3B"],
+			["3B", "5I", "", "5L", "4I", "4I", "", ""],
+		],
+		BATTAGLINI: [
+			["2B", "1I", "2S", "", "", "3O"],
+			["3O", "3O", "", "", "1I", "1I"],
+			["", "1I", "1I", "2B", "", ""],
+			["", "", "1I", "2S", "2B", ""],
+			["", "2S", "2S", "3O", "1I", "", "", ""],
+		],
+		BELLIZZI: [
+			["2S", "2S", "", "2O", "2O", ""],
+			["", "", "", "", "", "1E"],
+			["", "", "2O", "", "2S", "2S"],
+			["2OS", "2S", "2S", "2O", "2O", ""],
+			["2O", "2O", "", "2OS", "2S", "1E", "", ""],
+		],
+		BERTONI: [
+			["3L", "", "5F", "1E", "", ""],
+			["", "", "", "", "", ""],
+			["3E", "2L", "3F", "2S", "", ""],
+			["", "", "", "", "", ""],
+			["", "", "", "", "", "", "", ""],
+		],
+		BONUCCI: [
+			["4I", "3E", "3E", "", "1D", ""],
+			["1D", "1D", "4I", "3E", "", ""],
+			["4I", "4I", "", "3E", "", ""],
+			["", "", "", "1D", "1D", "4I"],
+			["4I", "4I", "1D", "1D", "", "", "", ""],
+		],
+		CALEPRICO: [
+			["", "", "", "2OS", "1E", ""],
+			["2C", "D", "D", "", "", ""],
+			["", "", "", "D", "D", "2I"],
+			["1E", "", "2C", "D", "D", "2OS"],
+			["2C", "", "D", "D", "1E", "2OS", "", ""],
+		],
+		CANOCCHI: [
+			["1D", "", "2D", "1C", "1L", "1L"],
+			["", "", "1C", "1C", "", ""],
+			["", "2I", "1D", "1C", "2D", ""],
+			["", "", "", "", "1C", "2I"],
+			["1C", "1L", "2I", "2D", "", "1D", "", ""],
+		],
+		"CASSARA'": [
+			["", "", "", "", "", ""],
+			["", "", "D", "D", "D", ""],
+			["", "", "", "", "", ""],
+			["", "", "D", "D", "D", ""],
+			["", "", "", "", "", "", "", ""],
+		],
+		"CASTELLINI C": [
+			["", "", "", "1S", "3L", "3L"],
+			["", "1S", "", "3L", "3B", "3B"],
+			["", "3B", "3D", "", "3L", "3L"],
+			["1S", "", "3L", "3L", "3D", "3D"],
+			["", "", "", "", "", "", "", ""],
+		],
+		"CASTELLINI F": [
+			["", "5L", "2E", "2E", "2OS", "2OS"],
+			["5L", "5L", "", "", "", ""],
+			["5L", "5L", "", "2E", "2OS", ""],
+			["2E", "2OS", "", "5L", "5L", "1E"],
+			["", "", "", "", "", "", "", ""],
+		],
+		CATENI: [
+			["3I", "3F", "5O", "", "5I", "5S"],
+			["3F", "", "5S", "5S", "5O", "3I"],
+			["", "", "", "", "3I", "5O"],
+			["3F", "", "5I", "", "", ""],
+			["", "", "", "5S", "", "5O", "3I", "3I"],
+		],
+		CEFARIELLO: [
+			["5I", "5I", "", "", "5L", "5L"],
+			["2I", "2I", "2L", "2L", "", ""],
+			["", "1S", "", "", "", ""],
+			["3I", "3I", "4I", "4I", "", ""],
+			["1S", "1S", "1S", "1S", "1S", "", "", ""],
+		],
+		CHERUBINI: [
+			["3D", "3B", "", "2B", "", ""],
+			["2B", "2B", "", "3D", "3D", ""],
+			["2B", "2B", "3B", "3B", "", ""],
+			["2B", "3B", "2D", "2D", "", ""],
+			["3D", "2B", "2D", "", "", "", "", ""],
+		],
+		CIACCI: [
+			["", "", "", "", "", ""],
+			["", "2L", "3L", "4B", "5L", ""],
+			["3L", "", "2L", "", "4B", "5L"],
+			["3L", "5L", "", "", "", ""],
+			["2L", "3L", "", "4B", "2L", "5L", "", ""],
+		],
+		CINCINNATO: [
+			["2OS", "1S", "", "1I", "4C", "3B"],
+			["4C", "3B", "1I", "", "D", "1S"],
+			["2OS", "", "", "", "", ""],
+			["3B", "1S", "D", "", "1I", ""],
+			["1I", "4C", "2OS", "", "", "", "", ""],
+		],
+		CIPRO: [
+			["", "", "", "", "", ""],
+			["", "", "", "", "5S", "3O"],
+			["5O", "", "2I", "2O", "5L", ""],
+			["", "", "4S", "1I", "", ""],
+			["", "", "", "4O", "5I", "3I", "3S", "4I"],
+		],
+		COMBS: [
+			["1S", "", "2L", "2L", "4I", ""],
+			["", "", "", "", "", ""],
+			["", "2I", "", "", "2I", "1E"],
+			["", "", "", "", "", ""],
+			["", "", "", "", "", "", "", ""],
+		],
+		COVINO: [
+			["", "", "5E", "4F", "", "4E"],
+			["4F", "4F", "", "4E", "5E", "5E"],
+			["", "5E", "4E", "4E", "4F", "4F"],
+			["", "", "", "4F", "5E", "5E"],
+			["5E", "4F", "", "", "", "", "", ""],
+		],
+		"D'ETTORRE": [
+			["4E", "4E", "4C", "", "", ""],
+			["4E", "", "", "5E", "3C", "3C"],
+			["4C", "3C", "5E", "5E", "4E", ""],
+			["5E", "3C", "", "", "", ""],
+			["4C", "", "4E", "5E", "", "3C", "", ""],
+		],
+		"DA POZZO": [
+			["", "3D", "3L", "5F", "1B", "4D"],
+			["", "5D", "5F", "D", "", ""],
+			["1B", "5D", "", "5F", "D", ""],
+			["4D", "3L", "3D", "", "", ""],
+			["", "5D", "4D", "3L", "3D", "", "", ""],
+		],
+		"DI DOMENICO": [
+			["", "4D", "4D", "3L", "", "5D"],
+			["", "", "", "", "3L", "3L"],
+			["", "", "3L", "3D", "4D", ""],
+			["", "3D", "", "4D", "5D", "5D"],
+			["", "3D", "3L", "4D", "5D", "5D", "", ""],
+		],
+		"DI GIOIA": [
+			["5F", "5F", "2O", "", "1S", "1S"],
+			["", "", "4O", "5F", "1S", ""],
+			["2O", "5F", "1S", "", "4O", "4O"],
+			["", "", "", "", "5F", "5F"],
+			["", "", "", "2O", "", "5F", "4O", ""],
+		],
+		"DI RISIO": [
+			["3F", "1B", "", "", "", ""],
+			["", "4S", "1B", "1B", "3F", "3F"],
+			["3F", "4S", "4S", "1B", "1B", ""],
+			["", "", "", "", "3F", "3F"],
+			["3F", "", "1B", "1B", "4S", "", "", ""],
+		],
+		EZIO: [
+			["2E", "3I", "3O", "3O", "", ""],
+			["4O", "2E", "3O", "3S", "", ""],
+			["", "", "", "3I", "3S", ""],
+			["3O", "3O", "", "4O", "", ""],
+			["3I", "3S", "4O", "", "3O", "3O", "", ""],
+		],
+		FETI: [
+			["", "", "", "", "", ""],
+			["3E", "4O", "3D", "", "", ""],
+			["", "", "", "4O", "3E", "3E"],
+			["", "", "", "", "", ""],
+			["4O", "4O", "", "3D", "3E", "3E", "", ""],
+		],
+		FINESCHI: [
+			["3O", "3S", "", "", "D", "2O"],
+			["2L", "3S", "5I", "4O", "", ""],
+			["4O", "2O", "", "2L", "", ""],
+			["4O", "5I", "3O", "", "", ""],
+			["", "", "", "", "3S", "2O", "3O", "5I"],
+		],
+		FONZI: [
+			["", "3O", "", "4I", "4E", "5I"],
+			["3I", "4I", "4E", "5I", "1D", ""],
+			["", "", "", "4I", "", "3I"],
+			["5I", "4E", "1D", "", "3I", "3O"],
+			["1D", "3I", "3O", "4I", "", "5I", "", ""],
+		],
+		FRANCI: [
+			["4C", "4B", "", "3F", "3O", ""],
+			["", "", "", "3O", "3O", "5B"],
+			["4B", "4B", "", "5B", "", ""],
+			["4C", "3F", "", "4B", "5B", "5B"],
+			["3O", "5B", "4B", "", "", "", "", ""],
+		],
+		FRUSCIANTE: [
+			["3E", "D", "2I", "", "", ""],
+			["4I", "5E", "", "", "", ""],
+			["3I", "4E", "D", "", "", ""],
+			["4E", "", "2E", "5E", "D", "3I"],
+			["2E", "3E", "4I", "2I", "D", "", "", ""],
+		],
+		GAGE: [
+			["", "", "", "", "", ""],
+			["", "", "", "", "", ""],
+			["", "", "", "", "", ""],
+			["1L", "", "2L", "2L", "5I", ""],
+			["", "4I", "5I", "1L", "", "2L", "", ""],
+		],
+		GAGGI: [
+			["3C", "2C", "2C", "", "", ""],
+			["3C", "3C", "", "4C", "", ""],
+			["2C", "2C", "4C", "4C", "3C", ""],
+			["3C", "", "4C", "2C", "2C", ""],
+			["3C", "3C", "", "2C", "", "", "", ""],
+		],
+		GAMBETTI: [
+			["2C", "1E", "D", "", "", ""],
+			["", "3F", "1D", "", "D", "5F"],
+			["2L", "D", "", "", "", ""],
+			["5F", "1L", "1E", "", "", ""],
+			["1L", "D", "3F", "2L", "1D", "2C", "", ""],
+		],
+		GENTILE: [
+			["", "1D", "1D", "5B", "D", "4B"],
+			["4B", "4B", "", "", "3S", "3S"],
+			["", "5B", "5B", "1D", "1D", "3S"],
+			["1D", "1D", "", "", "", ""],
+			["3S", "1D", "", "", "", "", "", ""],
+		],
+		GIORDANI: [
+			["", "", "", "D", "2E", "2E"],
+			["1E", "1E", "2E", "2E", "", ""],
+			["2E", "2OS", "2OS", "", "", ""],
+			["", "2E", "2OS", "", "1E", "1E"],
+			["2OS", "2OS", "1E", "1E", "", "", "", ""],
+		],
+		GUASCONI: [
+			["1O", "2D", "2OS", "", "", ""],
+			["1S", "D", "5O", "1D", "1O", ""],
+			["2D", "D", "1O", "1S", "5O", ""],
+			["", "", "", "1S", "2OS", "1D"],
+			["", "", "", "", "2OS", "", "5O", ""],
+		],
+		GUERRINI: [
+			["", "3C", "3C", "2C", "", ""],
+			["5O", "", "2C", "3C", "", ""],
+			["3C", "", "5O", "2C", "2C", "2E"],
+			["", "2C", "3C", "3C", "", ""],
+			["5O", "2C", "2C", "", "3C", "", "", ""],
+		],
+		GUIDI: [
+			["C", "C", "C", "C", "", ""],
+			["5F", "5F", "", "", "C", ""],
+			["C", "4O", "", "", "5F", "5F"],
+			["", "", "5F", "5F", "4O", "4O"],
+			["", "", "C", "5F", "4O", "", "", ""],
+		],
+		LAGHI: [
+			["", "", "", "", "", ""],
+			["", "", "", "", "", ""],
+			["4F", "3L", "", "5I", "", ""],
+			["4F", "1C", "5L", "5I", "", ""],
+			["3L", "1C", "5L", "", "", "", "", ""],
+		],
+		"LO GRASSO": [
+			["5S", "", "", "", "", ""],
+			["5S", "5S", "", "1S", "4S", "4S"],
+			["1S", "", "", "1L", "4S", "4S"],
+			["", "5S", "5S", "4S", "", ""],
+			["", "", "4S", "4S", "1L", "5S", "5S", ""],
+		],
+		MACHETTI: [
+			["", "4F", "4F", "5I", "5O", "5O"],
+			["5I", "5I", "4F", "4F", "", ""],
+			["", "", "", "", "5I", "5I"],
+			["", "4F", "4F", "", "", "5I"],
+			["5I", "5O", "5O", "4F", "", "", "", ""],
+		],
+		MANGO: [
+			["", "D", "5S", "4D", "", ""],
+			["", "", "3C", "D", "1E", "5S"],
+			["", "", "2E", "D", "1E", "4D"],
+			["", "1E", "4D", "", "3C", "2E"],
+			["", "", "", "3C", "5S", "2E", "", ""],
+		],
+		MASI: [
+			["2L", "2L", "5I", "2I", "2I", ""],
+			["", "", "", "", "2I", "5I"],
+			["", "5I", "5I", "", "2L", "2L"],
+			["2I", "2I", "2L", "2L", "5I", ""],
+			["2I", "2I", "5I", "5I", "", "2L", "", ""],
+		],
+		MATTERA: [
+			["1I", "3I", "", "", "", ""],
+			["3L", "3L", "4I", "1I", "", ""],
+			["", "", "", "", "", ""],
+			["", "", "", "", "", ""],
+			["", "5L", "3I", "1I", "", "1L", "5L", ""],
+		],
+		MAZZETTI: [
+			["", "", "1L", "5E", "2S", "3E"],
+			["4S", "1L", "3E", "", "", ""],
+			["5E", "2S", "1L", "", "", ""],
+			["2S", "D", "", "D", "4S", "3E"],
+			["4S", "5E", "1L", "", "", "", "", ""],
+		],
+		MENTUCCIA: [
+			["5D", "", "3S", "5O", "2D", ""],
+			["3D", "5O", "", "", "", ""],
+			["3D", "", "3S", "5D", "2O", ""],
+			["3D", "2D", "2O", "", "", ""],
+			["5D", "2D", "", "5O", "2O", "3S", "", ""],
+		],
+		MESSINA: [
+			["", "", "", "", "4F", "2B"],
+			["", "", "", "3F", "5F", "4O"],
+			["5F", "3F", "", "4F", "1C", "2B"],
+			["1C", "4O", "3F", "2B", "", ""],
+			["", "", "5F", "1C", "4F", "4O", "", ""],
+		],
+		MUTARELLI: [
+			["5B", "5B", "1B", "1L", "", ""],
+			["", "1B", "", "5B", "1L", ""],
+			["5B", "1B", "1B", "", "", ""],
+			["1L", "5B", "5B", "", "1B", "1B"],
+			["", "1B", "5B", "1L", "", "", "", ""],
+		],
+		NANNETTI: [
+			["", "", "3D", "3D", "5B", "5B"],
+			["", "", "2B", "2B", "2C", "2C"],
+			["", "", "3C", "3C", "1I", "1I"],
+			["", "", "", "", "4C", "4C"],
+			["4B", "4B", "3B", "3B", "", "", "", ""],
+		],
+		PARIGI: [
+			["", "", "", "", "1C", "4F"],
+			["", "1C", "C", "2C", "", ""],
+			["2I", "D", "4F", "4S", "", ""],
+			["C", "C", "C", "", "", "4S"],
+			["", "", "4F", "D", "2C", "2I", "4S", ""],
+		],
+		PASQUI: [
+			["", "", "1E", "", "3E", "4I"],
+			["1I", "", "5E", "", "", ""],
+			["4E", "3E", "4I", "", "2E", "5E"],
+			["", "", "", "1E", "3E", "4E"],
+			["", "", "5E", "4E", "2E", "1I", "4I", ""],
+		],
+		PELLEGRINI: [
+			["", "", "", "", "", ""],
+			["", "", "", "", "", ""],
+			["", "", "", "", "", ""],
+			["", "", "", "1O", "1S", "1L"],
+			["", "", "", "", "", "", "", ""],
+		],
+		PERRETTI: [
+			["4O", "4O", "4O", "4O", "4O", ""],
+			["2D", "2D", "", "", "", ""],
+			["3O", "3O", "3O", "3O", "3O", ""],
+			["1O", "D", "D", "", "", ""],
+			["1O", "1O", "1O", "1O", "1O", "", "", ""],
+		],
+		RENNENKAMFF: [
+			["", "2E", "1I", "2S", "", ""],
+			["2E", "1I", "", "", "2E", ""],
+			["1I", "2E", "2S", "", "", ""],
+			["", "", "", "2E", "2E", "2S"],
+			["", "", "", "", "", "", "", ""],
+		],
+		RICCI: [
+			["", "", "", "", "1O", "1O"],
+			["1O", "1O", "2D", "2D", "", ""],
+			["1O", "1O", "2D", "", "", ""],
+			["2D", "", "1O", "4C", "2L", "2L"],
+			["", "2L", "2L", "", "4C", "4C", "", ""],
+		],
+		RIENZO: [
+			["", "", "", "", "", ""],
+			["", "", "1L", "", "3I", "2E"],
+			["", "", "", "", "", ""],
+			["", "", "1L", "2OS", "", "1I"],
+			["", "", "", "2S", "3L", "1I", "5I", "5L"],
+		],
+		SANTORELLI: [
+			["5O", "5O", "4E", "", "3D", "3D"],
+			["", "4E", "4B", "5O", "", "3D"],
+			["", "", "", "5O", "3D", "3D"],
+			["", "", "4E", "3D", "4B", "4B"],
+			["", "", "3D", "", "4B", "", "", ""],
+		],
+		SANTORIELLO: [
+			["4B", "", "5L", "4C", "3S", "3S"],
+			["", "", "", "", "4C", "4C"],
+			["", "3S", "", "4B", "4C", "4C"],
+			["5L", "4C", "", "", "", ""],
+			["5L", "5L", "4C", "3S", "", "4B", "", ""],
+		],
+		SCALI: [
+			["", "2B", "2B", "3B", "3B", ""],
+			["", "", "3B", "3B", "2B", ""],
+			["", "", "", "", "", ""],
+			["", "2B", "2B", "3B", "3B", ""],
+			["", "3B", "2B", "2B", "", "", "", ""],
+		],
+		SCARPINI: [
+			["", "", "", "4E", "5E", "5E"],
+			["5E", "3E", "", "", "4E", ""],
+			["", "", "", "", "5E", "4E"],
+			["3E", "3E", "5E", "4E", "4E", ""],
+			["4E", "4E", "3E", "", "5E", "5E", "", ""],
+		],
+		SELIS: [
+			["2I", "2I", "4I", "", "", ""],
+			["", "", "2I", "2I", "4I", "4I"],
+			["", "", "", "2I", "4I", "4I"],
+			["4I", "4I", "2I", "2I", "", ""],
+			["", "", "", "", "", "", "", ""],
+		],
+		SGUERRI: [
+			["1E", "2O", "4B", "1B", "", ""],
+			["1B", "", "1E", "1E", "4B", "4B"],
+			["1E", "1E", "4B", "", "", ""],
+			["2O", "2O", "", "", "", ""],
+			["1E", "1E", "2O", "", "1B", "", "", ""],
+		],
+		SILVESTRI: [
+			["", "", "3F", "3I", "5S", ""],
+			["1L", "3I", "5L", "", "", ""],
+			["2S", "3I", "", "3F", "", ""],
+			["", "", "1L", "5S", "2S", "5L"],
+			["5S", "D", "", "3F", "5L", "2S", "", ""],
+		],
+		SODI: [
+			["", "2OS", "", "D", "", ""],
+			["2OS", "2OS", "2OS", "2OS", "2OS", ""],
+			["1C", "1C", "D", "", "1L", "1L"],
+			["1B", "1B", "", "", "", ""],
+			["", "", "", "", "3F", "3F", "3L", "3L"],
+		],
+		TACCHI: [
+			["5E", "5E", "5D", "5D", "", ""],
+			["", "", "", "", "4D", "4D"],
+			["1D", "1D", "1E", "1E", "", ""],
+			["", "", "3E", "3E", "4F", "4F"],
+			["", "", "2E", "2E", "4E", "4E", "", ""],
+		],
+		TADDEI: [
+			["", "", "", "", "", ""],
+			["", "", "", "", "", ""],
+			["", "", "", "", "", ""],
+			["2I", "2I", "", "", "", ""],
+			["", "2I", "", "", "", "", "", ""],
+		],
+		TESTA: [
+			["4F", "", "", "3S", "5F", "5F"],
+			["", "", "3S", "4S", "4F", "4F"],
+			["4S", "4F", "5F", "3S", "", ""],
+			["4S", "5F", "", "", "", ""],
+			["4F", "4S", "3S", "", "5F", "", "", ""],
+		],
+		TOGNACCINI: [
+			["4D", "5D", "", "", "", ""],
+			["5B", "", "4D", "4D", "5D", "5D"],
+			["5D", "4D", "4D", "", "", "5B"],
+			["", "", "5D", "5D", "", ""],
+			["4D", "4D", "5D", "5B", "5B", "", "", ""],
+		],
+		TOPPINI: [
+			["2D", "4C", "", "1D", "2B", "3C"],
+			["", "", "", "", "5B", "4E"],
+			["3B", "3D", "5D", "4D", "", ""],
+			["2C", "5E", "4B", "", "", ""],
+			["1B", "2E", "1C", "", "", "4F", "", ""],
+		],
+		TOZZI: [
+			["", "", "", "3C", "4B", "1E"],
+			["3B", "5B", "4C", "", "", ""],
+			["", "4C", "2B", "", "D", "4B"],
+			["", "4B", "3B", "5B", "", "3C"],
+			["2B", "D", "3C", "4C", "3B", "5B", "", ""],
+		],
+		ULIVIERI: [
+			["", "3L", "3I", "", "5D", ""],
+			["3L", "3L", "5D", "5D", "", ""],
+			["", "", "", "3L", "5D", "5D"],
+			["", "5D", "3I", "3I", "3L", "3L"],
+			["", "", "3I", "5D", "", "3L", "", ""],
+		],
+		VALENTINI: [
+			["1C", "1O", "1O", "5L", "", ""],
+			["C", "", "1O", "5L", "1C", "1C"],
+			["", "", "1C", "1O", "1O", ""],
+			["", "", "", "1C", "1O", "1O"],
+			["", "", "", "", "1C", "1C", "5L", ""],
+		],
+		"VANNINI ANG": [
+			["2O", "", "", "", "", ""],
+			["2O", "2O", "2O", "2O", "2O", ""],
+			["5S", "5S", "5S", "5S", "5S", ""],
+			["5O", "5O", "5O", "5O", "5O", ""],
+			["5F", "5F", "", "", "", "", "", ""],
+		],
+		"VANNINI ANI": [
+			["", "1C", "1C", "5S", "3I", "3I"],
+			["1C", "", "3I", "3I", "3E", "3E"],
+			["", "", "3I", "", "", ""],
+			["", "", "1C", "", "5S", ""],
+			["3E", "5S", "", "3I", "3I", "", "", ""],
+		],
+		VANNONI: [
+			["4S", "4S", "4S", "4S", "4S", ""],
+			["2S", "2S", "2S", "2S", "2S", ""],
+			["C", "C", "", "", "", ""],
+			["3S", "3S", "3S", "3S", "3S", ""],
+			["2S", "", "", "", "", "", "", ""],
+		],
+		VANNOZZI: [
+			["1L", "1L", "2L", "", "2L", "2L"],
+			["", "", "", "1L", "2L", "2L"],
+			["1L", "1L", "", "", "", ""],
+			["2L", "2L", "", "1L", "1L", ""],
+			["", "", "", "", "", "", "", ""],
+		],
+		VECCHI: [
+			["1B", "C", "C", "C", "4D", ""],
+			["5D", "3D", "", "", "", ""],
+			["", "2D", "C", "", "", ""],
+			["5D", "4D", "", "1B", "", ""],
+			["C", "C", "C", "C", "2D", "3D", "", ""],
+		],
+		VITI: [
+			["", "", "", "3E", "3F", "3F"],
+			["4D", "4D", "3F", "", "", ""],
+			["4D", "", "3E", "", "3F", "3F"],
+			["", "", "", "3F", "4D", "4D"],
+			["", "3F", "C", "3E", "4D", "4D", "", ""],
+		],
+	};
+
+	const classesTimetables = {};
+
+	const timetableTimeSlots = [
+		"8:05-9:00",
+		"9:00-10:00",
+		"10:00-10:50",
+		"11:10-12:00",
+		"12:00-12:55",
+		"12:55-13:50",
+		"14:20-15:20",
+		"15:20-16:20",
+	];
+
+	// DOM elements
+	const timetableTypeSelect = document.getElementById("timetableTypeSelect");
+	const timetableItemSelectGroup = document.getElementById(
+		"timetableItemSelectGroup"
+	);
+	const timetableItemSelect = document.getElementById("timetableItemSelect");
+	const timetableItemLabel = document.getElementById("timetableItemLabel");
+	const timetableDisplayContainer = document.getElementById(
+		"timetableDisplayContainer"
+	);
+	const exportPdfButton = document.getElementById("exportPdfButton");
+
+	// Event listeners
+	timetableTypeSelect.addEventListener("change", handleTimetableTypeChange);
+	timetableItemSelect.addEventListener("change", handleTimetableItemChange);
+	exportPdfButton.addEventListener("click", Export);
+
+	function compileClassesTimetables() {
+		// compile classes timetable from teachers timetable
+		for (let teacher in teachersTimetables) {
+			let schedule = teachersTimetables[teacher];
+			for (let day = 0; day < schedule.length; day++) {
+				for (let period = 0; period < schedule[day].length; period++) {
+					let className = schedule[day][period];
+
+					if (
+						[
+							"",
+							"R - Ricevimento",
+							"P - Pagamento",
+							"R",
+							"P",
+						].includes(className)
+					)
+						continue;
+
+					if (
+						className === "C" ||
+						className === "C - Collaborazione in Presidenza"
+					) {
+						className = "Presidenza";
+					}
+
+					if (className === "D" || className === "D - Disposizione") {
+						className = "A disposizione";
+					}
+
+					// If the class contains " - ", then the classname is the part before " - " and the subject is the part after
+					if (className.includes(" - ")) {
+						let parts = className.split(" - ");
+						className = parts[0].trim();
+						subject = parts[1].trim();
+					} else {
+						subject = "";
+						console.log("Error");
+					}
+
+					// Temporary fix for avoiding saturdays
+					if (day > 4) continue;
+
+					if (className) {
+						// Check if class timetable already exists
+						if (!classesTimetables[className]) {
+							classesTimetables[className] = [[], [], [], [], []];
+						}
+						// Check if day specific class timetable is populated for enough hours
+						if (
+							classesTimetables[className][day].length <
+							period + 1
+						) {
+							// Add items at the end of the array until it reaches the required length
+							while (
+								classesTimetables[className][day].length <
+								period + 1
+							) {
+								classesTimetables[className][day].push([]);
+							}
+						}
+						// Finally, add the teacher's name at the correct period
+						classesTimetables[className][day][period].push(
+							`${teacher} - ${subject}`
+						);
+					}
+				}
+			}
+		}
+		// Sort each class timetable object by class name alphabetically
+		const sortedClassesTimetables = {};
+		Object.keys(classesTimetables)
+			.sort()
+			.forEach((className) => {
+				sortedClassesTimetables[className] =
+					classesTimetables[className];
+			});
+		// Replace original object with sorted one
+		Object.keys(classesTimetables).forEach(
+			(key) => delete classesTimetables[key]
+		);
+		Object.assign(classesTimetables, sortedClassesTimetables);
+	}
+
+	compileClassesTimetables();
+
+	// If classes timetables still has even one placeholder (i.e. "") anywhere in the schedule, throw an error
+	for (let className in classesTimetables) {
+		let schedule = classesTimetables[className];
+		for (let day = 0; day < schedule.length; day++) {
+			for (let period = 0; period < schedule[day].length; period++) {
+				if (schedule[day][period] === "") {
+					console.error(
+						`Error: Class ${className} has an unassigned period on day ${
+							day + 1
+						}, period ${period + 1}`
+					);
+				}
+			}
+		}
+	}
+	console.log(classesTimetables);
+	console.log(teachersTimetables);
+
+	function handleTimetableTypeChange() {
+		const selectedType = timetableTypeSelect.value;
+		// Clear previous options
+		timetableItemSelect.innerHTML =
+			'<option value="">-- Select --</option>';
+
+		if (selectedType === "") {
+			timetableItemSelectGroup.classList.add("timetable-hidden");
+			exportPdfButton.classList.add("timetable-hidden");
+			return;
+		}
+
+		// Show second dropdown
+		timetableItemSelectGroup.classList.remove("timetable-hidden");
+
+		// Update label and populate options
+		if (selectedType === "teachers") {
+			timetableItemLabel.textContent = "Seleziona Professore:";
+			for (teacher in teachersTimetables) {
+				const option = document.createElement("option");
+				option.value = teacher;
+				option.textContent = teacher;
+				timetableItemSelect.appendChild(option);
+			}
+		} else if (selectedType === "classes") {
+			timetableItemLabel.textContent = "Seleziona Classe:";
+			for (className in classesTimetables) {
+				const option = document.createElement("option");
+				option.value = className;
+				option.textContent = className;
+				timetableItemSelect.appendChild(option);
+			}
+		}
+	}
+
+	function handleTimetableItemChange() {
+		const selectedType = timetableTypeSelect.value;
+		const selectedItem = timetableItemSelect.value;
+
+		if (selectedItem === "") {
+			exportPdfButton.classList.add("timetable-hidden");
+			timetableDisplayContainer.innerHTML =
+				'<div class="timetable-no-data">Please select an item to view the timetable.</div>';
+			return;
+		} else {
+			exportPdfButton.classList.remove("timetable-hidden");
+		}
+
+		displayTimetableSchedule(selectedType, selectedItem);
+	}
+
+	function displayTimetableSchedule(type, itemName) {
+		let schedule;
+		let title;
+
+		if (type === "teachers") {
+			schedule = teachersTimetables[itemName];
+			title = `Orario del docente ${itemName}`;
+		} else if (type === "classes") {
+			schedule = classesTimetables[itemName];
+			title = `Orario della classe ${itemName}`;
+		}
+
+		if (!schedule) {
+			timetableDisplayContainer.innerHTML =
+				'<div class="timetable-no-data">Nessun orario disponibile.</div>';
+			return;
+		}
+
+		let html = `<h2 class="timetable-schedule-title">${title}</h2><table class="timetable-table"><thead><tr class="timetable-table-row"><th class="timetable-table-header">Orari</th>`;
+
+		// Add day headers
+		const days = ["Lunedì", "Martedì", "Mercoledì", "Giovedì", "Venerdì"];
+		days.forEach((day) => {
+			html += `<th class="timetable-table-header">${day}</th>`;
+		});
+		html += "</tr></thead><tbody>";
+
+		// Find how many periods are in the longest day
+		let maxPeriods = 6;
+		schedule.forEach((day) => {
+			// Consider up to the last non-empty period
+			for (let i = day.length - 1; i >= 0; i--) {
+				if (day[i] !== "") {
+					day.length = i + 1;
+					break;
+				}
+			}
+			if (day.length > maxPeriods) {
+				maxPeriods = day.length;
+			}
+		});
+
+		// Add time slots and subjects
+		for (let index = 0; index < maxPeriods; index++) {
+			const timeSlot = timetableTimeSlots[index] || `Period ${index + 1}`;
+			html += `<tr class="timetable-table-row"><td class="timetable-table-cell timetable-time-slot">${timeSlot}</td>`;
+			for (let day = 0; day < 5; day++) {
+				console.log(schedule);
+				console.log(day);
+				console.log(index);
+				const subject = schedule[day][index] || "";
+				if (subject) {
+					// If we are displaying a class timetable, subject may be an array of teachers
+					if (type === "classes" && Array.isArray(subject)) {
+						html += '<td class="timetable-table-cell">';
+						subject.forEach((entry, i) => {
+							const parts = entry.split(" - ");
+							html += `<span class="timetable-subject">${parts[0]}</span>`;
+							if (parts[1]) {
+								html += `<br><span class="timetable-room">${parts[1]}</span>`;
+							}
+							if (i < subject.length - 1) {
+								html += "<hr>";
+							}
+						});
+						html += "</td>";
+						continue;
+					}
+					// If the subject contains " - ", split it into subject and room
+					const parts = subject.split(" - ");
+					// If classname is R, P or D, display it with a different color
+					additionalStyle = "";
+					if (parts[0] === "R") {
+						additionalStyle = '"color: red;"';
+					} else if (parts[0] === "P") {
+						additionalStyle = '"color: blue;"';
+					} else if (parts[0] === "D") {
+						additionalStyle = '"color: green;"';
+					} else if (parts[0] === "C") {
+						additionalStyle = '"color: orange;"';
+					}
+
+					html += `<td class="timetable-table-cell"><span class="timetable-subject" style=${additionalStyle}>${parts[0]}</span>`;
+					if (parts[1]) {
+						html += `<br><span class="timetable-room" style=${additionalStyle}>${parts[1]}</span>`;
+					}
+					html += "</td>";
+				} else {
+					html += '<td class="timetable-table-cell"></td>';
+				}
+			}
+			html += "</tr>";
+		}
+
+		html += "</tbody></table>";
+		timetableDisplayContainer.innerHTML = html;
+	}
+	function Export() {
+		// Scroll to the top of the page
+		window.scrollTo(0, 0);
+
+		const element = document.getElementById("timetableDisplayContainer");
+		const selectedType = timetableTypeSelect.value;
+		const selectedItem = timetableItemSelect.value;
+
+		// Generate filename
+		const filename = `Orario_${
+			selectedType === "teachers" ? "Docente" : "Classe"
+		}_${selectedItem.replace(/\s+/g, "_")}.pdf`;
+
+		const opt = {
+			margin: 10,
+			filename: filename,
+			image: { type: "jpeg", quality: 0.98 },
+			html2canvas: { scale: 2, useCORS: true },
+			jsPDF: { unit: "mm", format: "a4", orientation: "landscape" },
+		};
+
+		html2pdf().set(opt).from(element).save();
+	}
+</script>
