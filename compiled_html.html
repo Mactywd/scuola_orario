@@ -2,576 +2,3662 @@
 
 <script>
 	const teachersTimetables = {
-		APRILE: [
-			["3S", "5S", "", "", "", ""],
-			["3S", "", "4S", "", "4O", "5O"],
-			["3S", "5O", "4O", "", "", ""],
-			["5S", "4S", "4O", "3O", "3O", ""],
-			["", "3O", "5S", "", "5O", "4S", "", ""],
-		],
-		ARENA: [
-			["", "", "1S", "2D", "1I", "1I"],
-			["", "", "1S", "1I", "2D", "2D"],
-			["", "", "", "2D", "1S", "1S"],
-			["1I", "1I", "1S", "", "2D", "2D"],
-			["2D", "", "1I", "1I", "", "", "", ""],
-		],
-		BAIOCCHI: [
-			["3B", "", "D", "4B", "3C", "4C"],
-			["", "4C", "5B", "", "", ""],
-			["", "", "", "1I", "2B", "3C"],
-			["4B", "D", "", "", "", ""],
-			["5B", "1I", "D", "D", "2B", "3B", "", ""],
-		],
-		BARBATO: [
-			["", "", "5B", "1O", "2C", "2I"],
-			["", "2C", "D", "1O", "1B", "2I"],
-			["", "", "2C", "D", "5B", ""],
-			["5B", "1O", "1B", "", "2I", ""],
-			["", "", "", "", "2I", "1B", "", ""],
-		],
-		BATELLI: [
-			["5L", "4I", "3B", "", "", ""],
-			["", "", "", "4I", "5I", "5L"],
-			["5I", "", "5L", "5L", "3B", "3B"],
-			["", "", "", "", "4I", "3B"],
-			["3B", "5I", "", "5L", "4I", "4I", "", ""],
-		],
-		BATTAGLINI: [
-			["2B", "1I", "2S", "", "", "3O"],
-			["3O", "3O", "", "", "1I", "1I"],
-			["", "1I", "1I", "2B", "", ""],
-			["", "", "1I", "2S", "2B", ""],
-			["", "2S", "2S", "3O", "1I", "", "", ""],
-		],
-		BELLIZZI: [
-			["2S", "2S", "", "2O", "2O", ""],
-			["", "", "", "", "", "1E"],
-			["", "", "2O", "", "2S", "2S"],
-			["2OS", "2S", "2S", "2O", "2O", ""],
-			["2O", "2O", "", "2OS", "2S", "1E", "", ""],
-		],
-		BERTONI: [
-			["3L", "", "5F", "1E", "", ""],
-			["", "", "", "", "", ""],
-			["3E", "2L", "3F", "2S", "", ""],
-			["", "", "", "", "", ""],
-			["", "", "", "", "", "", "", ""],
-		],
-		BONUCCI: [
-			["4I", "3E", "3E", "", "1D", ""],
-			["1D", "1D", "4I", "3E", "", ""],
-			["4I", "4I", "", "3E", "", ""],
-			["", "", "", "1D", "1D", "4I"],
-			["4I", "4I", "1D", "1D", "", "", "", ""],
-		],
-		CALEPRICO: [
-			["", "", "", "2OS", "1E", ""],
-			["2C", "D", "D", "", "", ""],
-			["", "", "", "D", "D", "2I"],
-			["1E", "", "2C", "D", "D", "2OS"],
-			["2C", "", "D", "D", "1E", "2OS", "", ""],
-		],
-		CANOCCHI: [
-			["1D", "", "2D", "1C", "1L", "1L"],
-			["", "", "1C", "1C", "", ""],
-			["", "2I", "1D", "1C", "2D", ""],
-			["", "", "", "", "1C", "2I"],
-			["1C", "1L", "2I", "2D", "", "1D", "", ""],
-		],
-		"CASSARA'": [
-			["", "", "", "", "", ""],
-			["", "", "D", "D", "D", ""],
-			["", "", "", "", "", ""],
-			["", "", "D", "D", "D", ""],
-			["", "", "", "", "", "", "", ""],
-		],
-		"CASTELLINI C": [
-			["", "", "", "1S", "3L", "3L"],
-			["", "1S", "", "3L", "3B", "3B"],
-			["", "3B", "3D", "", "3L", "3L"],
-			["1S", "", "3L", "3L", "3D", "3D"],
-			["", "", "", "", "", "", "", ""],
-		],
-		"CASTELLINI F": [
-			["", "5L", "2E", "2E", "2OS", "2OS"],
-			["5L", "5L", "", "", "", ""],
-			["5L", "5L", "", "2E", "2OS", ""],
-			["2E", "2OS", "", "5L", "5L", "1E"],
-			["", "", "", "", "", "", "", ""],
-		],
-		CATENI: [
-			["3I", "3F", "5O", "", "5I", "5S"],
-			["3F", "", "5S", "5S", "5O", "3I"],
-			["", "", "", "", "3I", "5O"],
-			["3F", "", "5I", "", "", ""],
-			["", "", "", "5S", "", "5O", "3I", "3I"],
-		],
-		CEFARIELLO: [
-			["5I", "5I", "", "", "5L", "5L"],
-			["2I", "2I", "2L", "2L", "", ""],
-			["", "1S", "", "", "", ""],
-			["3I", "3I", "4I", "4I", "", ""],
-			["1S", "1S", "1S", "1S", "1S", "", "", ""],
-		],
-		CHERUBINI: [
-			["3D", "3B", "", "2B", "", ""],
-			["2B", "2B", "", "3D", "3D", ""],
-			["2B", "2B", "3B", "3B", "", ""],
-			["2B", "3B", "2D", "2D", "", ""],
-			["3D", "2B", "2D", "", "", "", "", ""],
-		],
-		CIACCI: [
-			["", "", "", "", "", ""],
-			["", "2L", "3L", "4B", "5L", ""],
-			["3L", "", "2L", "", "4B", "5L"],
-			["3L", "5L", "", "", "", ""],
-			["2L", "3L", "", "4B", "2L", "5L", "", ""],
-		],
-		CINCINNATO: [
-			["2OS", "1S", "", "1I", "4C", "3B"],
-			["4C", "3B", "1I", "", "D", "1S"],
-			["2OS", "", "", "", "", ""],
-			["3B", "1S", "D", "", "1I", ""],
-			["1I", "4C", "2OS", "", "", "", "", ""],
-		],
-		CIPRO: [
-			["", "", "", "", "", ""],
-			["", "", "", "", "5S", "3O"],
-			["5O", "", "2I", "2O", "5L", ""],
-			["", "", "4S", "1I", "", ""],
-			["", "", "", "4O", "5I", "3I", "3S", "4I"],
-		],
-		COMBS: [
-			["1S", "", "2L", "2L", "4I", ""],
-			["", "", "", "", "", ""],
-			["", "2I", "", "", "2I", "1E"],
-			["", "", "", "", "", ""],
-			["", "", "", "", "", "", "", ""],
-		],
-		COVINO: [
-			["", "", "5E", "4F", "", "4E"],
-			["4F", "4F", "", "4E", "5E", "5E"],
-			["", "5E", "4E", "4E", "4F", "4F"],
-			["", "", "", "4F", "5E", "5E"],
-			["5E", "4F", "", "", "", "", "", ""],
-		],
-		"D'ETTORRE": [
-			["4E", "4E", "4C", "", "", ""],
-			["4E", "", "", "5E", "3C", "3C"],
-			["4C", "3C", "5E", "5E", "4E", ""],
-			["5E", "3C", "", "", "", ""],
-			["4C", "", "4E", "5E", "", "3C", "", ""],
-		],
-		"DA POZZO": [
-			["", "3D", "3L", "5F", "1B", "4D"],
-			["", "5D", "5F", "D", "", ""],
-			["1B", "5D", "", "5F", "D", ""],
-			["4D", "3L", "3D", "", "", ""],
-			["", "5D", "4D", "3L", "3D", "", "", ""],
-		],
-		"DI DOMENICO": [
-			["", "4D", "4D", "3L", "", "5D"],
-			["", "", "", "", "3L", "3L"],
-			["", "", "3L", "3D", "4D", ""],
-			["", "3D", "", "4D", "5D", "5D"],
-			["", "3D", "3L", "4D", "5D", "5D", "", ""],
-		],
-		"DI GIOIA": [
-			["5F", "5F", "2O", "", "1S", "1S"],
-			["", "", "4O", "5F", "1S", ""],
-			["2O", "5F", "1S", "", "4O", "4O"],
-			["", "", "", "", "5F", "5F"],
-			["", "", "", "2O", "", "5F", "4O", ""],
-		],
-		"DI RISIO": [
-			["3F", "1B", "", "", "", ""],
-			["", "4S", "1B", "1B", "3F", "3F"],
-			["3F", "4S", "4S", "1B", "1B", ""],
-			["", "", "", "", "3F", "3F"],
-			["3F", "", "1B", "1B", "4S", "", "", ""],
-		],
-		EZIO: [
-			["2E", "3I", "3O", "3O", "", ""],
-			["4O", "2E", "3O", "3S", "", ""],
-			["", "", "", "3I", "3S", ""],
-			["3O", "3O", "", "4O", "", ""],
-			["3I", "3S", "4O", "", "3O", "3O", "", ""],
-		],
-		FETI: [
-			["", "", "", "", "", ""],
-			["3E", "4O", "3D", "", "", ""],
-			["", "", "", "4O", "3E", "3E"],
-			["", "", "", "", "", ""],
-			["4O", "4O", "", "3D", "3E", "3E", "", ""],
-		],
-		FINESCHI: [
-			["3O", "3S", "", "", "D", "2O"],
-			["2L", "3S", "5I", "4O", "", ""],
-			["4O", "2O", "", "2L", "", ""],
-			["4O", "5I", "3O", "", "", ""],
-			["", "", "", "", "3S", "2O", "3O", "5I"],
-		],
-		FONZI: [
-			["", "3O", "", "4I", "4E", "5I"],
-			["3I", "4I", "4E", "5I", "1D", ""],
-			["", "", "", "4I", "", "3I"],
-			["5I", "4E", "1D", "", "3I", "3O"],
-			["1D", "3I", "3O", "4I", "", "5I", "", ""],
-		],
-		FRANCI: [
-			["4C", "4B", "", "3F", "3O", ""],
-			["", "", "", "3O", "3O", "5B"],
-			["4B", "4B", "", "5B", "", ""],
-			["4C", "3F", "", "4B", "5B", "5B"],
-			["3O", "5B", "4B", "", "", "", "", ""],
-		],
-		FRUSCIANTE: [
-			["3E", "D", "2I", "", "", ""],
-			["4I", "5E", "", "", "", ""],
-			["3I", "4E", "D", "", "", ""],
-			["4E", "", "2E", "5E", "D", "3I"],
-			["2E", "3E", "4I", "2I", "D", "", "", ""],
-		],
-		GAGE: [
-			["", "", "", "", "", ""],
-			["", "", "", "", "", ""],
-			["", "", "", "", "", ""],
-			["1L", "", "2L", "2L", "5I", ""],
-			["", "4I", "5I", "1L", "", "2L", "", ""],
-		],
-		GAGGI: [
-			["3C", "2C", "2C", "", "", ""],
-			["3C", "3C", "", "4C", "", ""],
-			["2C", "2C", "4C", "4C", "3C", ""],
-			["3C", "", "4C", "2C", "2C", ""],
-			["3C", "3C", "", "2C", "", "", "", ""],
-		],
-		GAMBETTI: [
-			["2C", "1E", "D", "", "", ""],
-			["", "3F", "1D", "", "D", "5F"],
-			["2L", "D", "", "", "", ""],
-			["5F", "1L", "1E", "", "", ""],
-			["1L", "D", "3F", "2L", "1D", "2C", "", ""],
-		],
-		GENTILE: [
-			["", "1D", "1D", "5B", "D", "4B"],
-			["4B", "4B", "", "", "3S", "3S"],
-			["", "5B", "5B", "1D", "1D", "3S"],
-			["1D", "1D", "", "", "", ""],
-			["3S", "1D", "", "", "", "", "", ""],
-		],
-		GIORDANI: [
-			["", "", "", "D", "2E", "2E"],
-			["1E", "1E", "2E", "2E", "", ""],
-			["2E", "2OS", "2OS", "", "", ""],
-			["", "2E", "2OS", "", "1E", "1E"],
-			["2OS", "2OS", "1E", "1E", "", "", "", ""],
-		],
-		GUASCONI: [
-			["1O", "2D", "2OS", "", "", ""],
-			["1S", "D", "5O", "1D", "1O", ""],
-			["2D", "D", "1O", "1S", "5O", ""],
-			["", "", "", "1S", "2OS", "1D"],
-			["", "", "", "", "2OS", "", "5O", ""],
-		],
-		GUERRINI: [
-			["", "3C", "3C", "2C", "", ""],
-			["5O", "", "2C", "3C", "", ""],
-			["3C", "", "5O", "2C", "2C", "2E"],
-			["", "2C", "3C", "3C", "", ""],
-			["5O", "2C", "2C", "", "3C", "", "", ""],
-		],
-		GUIDI: [
-			["C", "C", "C", "C", "", ""],
-			["5F", "5F", "", "", "C", ""],
-			["C", "4O", "", "", "5F", "5F"],
-			["", "", "5F", "5F", "4O", "4O"],
-			["", "", "C", "5F", "4O", "", "", ""],
-		],
-		LAGHI: [
-			["", "", "", "", "", ""],
-			["", "", "", "", "", ""],
-			["4F", "3L", "", "5I", "", ""],
-			["4F", "1C", "5L", "5I", "", ""],
-			["3L", "1C", "5L", "", "", "", "", ""],
-		],
-		"LO GRASSO": [
-			["5S", "", "", "", "", ""],
-			["5S", "5S", "", "1S", "4S", "4S"],
-			["1S", "", "", "1L", "4S", "4S"],
-			["", "5S", "5S", "4S", "", ""],
-			["", "", "4S", "4S", "1L", "5S", "5S", ""],
-		],
-		MACHETTI: [
-			["", "4F", "4F", "5I", "5O", "5O"],
-			["5I", "5I", "4F", "4F", "", ""],
-			["", "", "", "", "5I", "5I"],
-			["", "4F", "4F", "", "", "5I"],
-			["5I", "5O", "5O", "4F", "", "", "", ""],
-		],
-		MANGO: [
-			["", "D", "5S", "4D", "", ""],
-			["", "", "3C", "D", "1E", "5S"],
-			["", "", "2E", "D", "1E", "4D"],
-			["", "1E", "4D", "", "3C", "2E"],
-			["", "", "", "3C", "5S", "2E", "", ""],
-		],
-		MASI: [
-			["2L", "2L", "5I", "2I", "2I", ""],
-			["", "", "", "", "2I", "5I"],
-			["", "5I", "5I", "", "2L", "2L"],
-			["2I", "2I", "2L", "2L", "5I", ""],
-			["2I", "2I", "5I", "5I", "", "2L", "", ""],
-		],
-		MATTERA: [
-			["1I", "3I", "", "", "", ""],
-			["3L", "3L", "4I", "1I", "", ""],
-			["", "", "", "", "", ""],
-			["", "", "", "", "", ""],
-			["", "5L", "3I", "1I", "", "1L", "5L", ""],
-		],
-		MAZZETTI: [
-			["", "", "1L", "5E", "2S", "3E"],
-			["4S", "1L", "3E", "", "", ""],
-			["5E", "2S", "1L", "", "", ""],
-			["2S", "D", "", "D", "4S", "3E"],
-			["4S", "5E", "1L", "", "", "", "", ""],
-		],
-		MENTUCCIA: [
-			["5D", "", "3S", "5O", "2D", ""],
-			["3D", "5O", "", "", "", ""],
-			["3D", "", "3S", "5D", "2O", ""],
-			["3D", "2D", "2O", "", "", ""],
-			["5D", "2D", "", "5O", "2O", "3S", "", ""],
-		],
-		MESSINA: [
-			["", "", "", "", "4F", "2B"],
-			["", "", "", "3F", "5F", "4O"],
-			["5F", "3F", "", "4F", "1C", "2B"],
-			["1C", "4O", "3F", "2B", "", ""],
-			["", "", "5F", "1C", "4F", "4O", "", ""],
-		],
-		MUTARELLI: [
-			["5B", "5B", "1B", "1L", "", ""],
-			["", "1B", "", "5B", "1L", ""],
-			["5B", "1B", "1B", "", "", ""],
-			["1L", "5B", "5B", "", "1B", "1B"],
-			["", "1B", "5B", "1L", "", "", "", ""],
-		],
-		NANNETTI: [
-			["", "", "3D", "3D", "5B", "5B"],
-			["", "", "2B", "2B", "2C", "2C"],
-			["", "", "3C", "3C", "1I", "1I"],
-			["", "", "", "", "4C", "4C"],
-			["4B", "4B", "3B", "3B", "", "", "", ""],
-		],
-		PARIGI: [
-			["", "", "", "", "1C", "4F"],
-			["", "1C", "C", "2C", "", ""],
-			["2I", "D", "4F", "4S", "", ""],
-			["C", "C", "C", "", "", "4S"],
-			["", "", "4F", "D", "2C", "2I", "4S", ""],
-		],
-		PASQUI: [
-			["", "", "1E", "", "3E", "4I"],
-			["1I", "", "5E", "", "", ""],
-			["4E", "3E", "4I", "", "2E", "5E"],
-			["", "", "", "1E", "3E", "4E"],
-			["", "", "5E", "4E", "2E", "1I", "4I", ""],
-		],
-		PELLEGRINI: [
-			["", "", "", "", "", ""],
-			["", "", "", "", "", ""],
-			["", "", "", "", "", ""],
-			["", "", "", "1O", "1S", "1L"],
-			["", "", "", "", "", "", "", ""],
-		],
-		PERRETTI: [
-			["4O", "4O", "4O", "4O", "4O", ""],
-			["2D", "2D", "", "", "", ""],
-			["3O", "3O", "3O", "3O", "3O", ""],
-			["1O", "D", "D", "", "", ""],
-			["1O", "1O", "1O", "1O", "1O", "", "", ""],
-		],
-		RENNENKAMFF: [
-			["", "2E", "1I", "2S", "", ""],
-			["2E", "1I", "", "", "2E", ""],
-			["1I", "2E", "2S", "", "", ""],
-			["", "", "", "2E", "2E", "2S"],
-			["", "", "", "", "", "", "", ""],
-		],
-		RICCI: [
-			["", "", "", "", "1O", "1O"],
-			["1O", "1O", "2D", "2D", "", ""],
-			["1O", "1O", "2D", "", "", ""],
-			["2D", "", "1O", "4C", "2L", "2L"],
-			["", "2L", "2L", "", "4C", "4C", "", ""],
-		],
-		RIENZO: [
-			["", "", "", "", "", ""],
-			["", "", "1L", "", "3I", "2E"],
-			["", "", "", "", "", ""],
-			["", "", "1L", "2OS", "", "1I"],
-			["", "", "", "2S", "3L", "1I", "5I", "5L"],
-		],
-		SANTORELLI: [
-			["5O", "5O", "4E", "", "3D", "3D"],
-			["", "4E", "4B", "5O", "", "3D"],
-			["", "", "", "5O", "3D", "3D"],
-			["", "", "4E", "3D", "4B", "4B"],
-			["", "", "3D", "", "4B", "", "", ""],
-		],
-		SANTORIELLO: [
-			["4B", "", "5L", "4C", "3S", "3S"],
-			["", "", "", "", "4C", "4C"],
-			["", "3S", "", "4B", "4C", "4C"],
-			["5L", "4C", "", "", "", ""],
-			["5L", "5L", "4C", "3S", "", "4B", "", ""],
-		],
-		SCALI: [
-			["", "2B", "2B", "3B", "3B", ""],
-			["", "", "3B", "3B", "2B", ""],
-			["", "", "", "", "", ""],
-			["", "2B", "2B", "3B", "3B", ""],
-			["", "3B", "2B", "2B", "", "", "", ""],
-		],
-		SCARPINI: [
-			["", "", "", "4E", "5E", "5E"],
-			["5E", "3E", "", "", "4E", ""],
-			["", "", "", "", "5E", "4E"],
-			["3E", "3E", "5E", "4E", "4E", ""],
-			["4E", "4E", "3E", "", "5E", "5E", "", ""],
-		],
-		SELIS: [
-			["2I", "2I", "4I", "", "", ""],
-			["", "", "2I", "2I", "4I", "4I"],
-			["", "", "", "2I", "4I", "4I"],
-			["4I", "4I", "2I", "2I", "", ""],
-			["", "", "", "", "", "", "", ""],
-		],
-		SGUERRI: [
-			["1E", "2O", "4B", "1B", "", ""],
-			["1B", "", "1E", "1E", "4B", "4B"],
-			["1E", "1E", "4B", "", "", ""],
-			["2O", "2O", "", "", "", ""],
-			["1E", "1E", "2O", "", "1B", "", "", ""],
-		],
-		SILVESTRI: [
-			["", "", "3F", "3I", "5S", ""],
-			["1L", "3I", "5L", "", "", ""],
-			["2S", "3I", "", "3F", "", ""],
-			["", "", "1L", "5S", "2S", "5L"],
-			["5S", "D", "", "3F", "5L", "2S", "", ""],
-		],
-		SODI: [
-			["", "2OS", "", "D", "", ""],
-			["2OS", "2OS", "2OS", "2OS", "2OS", ""],
-			["1C", "1C", "D", "", "1L", "1L"],
-			["1B", "1B", "", "", "", ""],
-			["", "", "", "", "3F", "3F", "3L", "3L"],
-		],
-		TACCHI: [
-			["5E", "5E", "5D", "5D", "", ""],
-			["", "", "", "", "4D", "4D"],
-			["1D", "1D", "1E", "1E", "", ""],
-			["", "", "3E", "3E", "4F", "4F"],
-			["", "", "2E", "2E", "4E", "4E", "", ""],
-		],
-		TADDEI: [
-			["", "", "", "", "", ""],
-			["", "", "", "", "", ""],
-			["", "", "", "", "", ""],
-			["2I", "2I", "", "", "", ""],
-			["", "2I", "", "", "", "", "", ""],
-		],
-		TESTA: [
-			["4F", "", "", "3S", "5F", "5F"],
-			["", "", "3S", "4S", "4F", "4F"],
-			["4S", "4F", "5F", "3S", "", ""],
-			["4S", "5F", "", "", "", ""],
-			["4F", "4S", "3S", "", "5F", "", "", ""],
-		],
-		TOGNACCINI: [
-			["4D", "5D", "", "", "", ""],
-			["5B", "", "4D", "4D", "5D", "5D"],
-			["5D", "4D", "4D", "", "", "5B"],
-			["", "", "5D", "5D", "", ""],
-			["4D", "4D", "5D", "5B", "5B", "", "", ""],
-		],
-		TOPPINI: [
-			["2D", "4C", "", "1D", "2B", "3C"],
-			["", "", "", "", "5B", "4E"],
-			["3B", "3D", "5D", "4D", "", ""],
-			["2C", "5E", "4B", "", "", ""],
-			["1B", "2E", "1C", "", "", "4F", "", ""],
-		],
-		TOZZI: [
-			["", "", "", "3C", "4B", "1E"],
-			["3B", "5B", "4C", "", "", ""],
-			["", "4C", "2B", "", "D", "4B"],
-			["", "4B", "3B", "5B", "", "3C"],
-			["2B", "D", "3C", "4C", "3B", "5B", "", ""],
-		],
-		ULIVIERI: [
-			["", "3L", "3I", "", "5D", ""],
-			["3L", "3L", "5D", "5D", "", ""],
-			["", "", "", "3L", "5D", "5D"],
-			["", "5D", "3I", "3I", "3L", "3L"],
-			["", "", "3I", "5D", "", "3L", "", ""],
-		],
-		VALENTINI: [
-			["1C", "1O", "1O", "5L", "", ""],
-			["C", "", "1O", "5L", "1C", "1C"],
-			["", "", "1C", "1O", "1O", ""],
-			["", "", "", "1C", "1O", "1O"],
-			["", "", "", "", "1C", "1C", "5L", ""],
-		],
-		"VANNINI ANG": [
-			["2O", "", "", "", "", ""],
-			["2O", "2O", "2O", "2O", "2O", ""],
-			["5S", "5S", "5S", "5S", "5S", ""],
-			["5O", "5O", "5O", "5O", "5O", ""],
-			["5F", "5F", "", "", "", "", "", ""],
-		],
-		"VANNINI ANI": [
-			["", "1C", "1C", "5S", "3I", "3I"],
-			["1C", "", "3I", "3I", "3E", "3E"],
-			["", "", "3I", "", "", ""],
-			["", "", "1C", "", "5S", ""],
-			["3E", "5S", "", "3I", "3I", "", "", ""],
-		],
-		VANNONI: [
-			["4S", "4S", "4S", "4S", "4S", ""],
-			["2S", "2S", "2S", "2S", "2S", ""],
-			["C", "C", "", "", "", ""],
-			["3S", "3S", "3S", "3S", "3S", ""],
-			["2S", "", "", "", "", "", "", ""],
-		],
-		VANNOZZI: [
-			["1L", "1L", "2L", "", "2L", "2L"],
-			["", "", "", "1L", "2L", "2L"],
-			["1L", "1L", "", "", "", ""],
-			["2L", "2L", "", "1L", "1L", ""],
-			["", "", "", "", "", "", "", ""],
-		],
-		VECCHI: [
-			["1B", "C", "C", "C", "4D", ""],
-			["5D", "3D", "", "", "", ""],
-			["", "2D", "C", "", "", ""],
-			["5D", "4D", "", "1B", "", ""],
-			["C", "C", "C", "C", "2D", "3D", "", ""],
-		],
-		VITI: [
-			["", "", "", "3E", "3F", "3F"],
-			["4D", "4D", "3F", "", "", ""],
-			["4D", "", "3E", "", "3F", "3F"],
-			["", "", "", "3F", "4D", "4D"],
-			["", "3F", "C", "3E", "4D", "4D", "", ""],
-		],
-	};
+    "APRILE": [
+        [
+            "3S - Economia / Diritto Sport",
+            "5S - Economia / Diritto Sport",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "3S - Economia / Diritto Sport",
+            "P - Pagamento",
+            "4S - Economia / Diritto Sport",
+            "R - Ricevimenti",
+            "4O - Economia / Diritto Sport",
+            "5O - Economia / Diritto Sport"
+        ],
+        [
+            "3S - Economia / Diritto Sport",
+            "5O - Economia / Diritto Sport",
+            "4O - Economia / Diritto Sport",
+            "P - Pagamento",
+            "",
+            ""
+        ],
+        [
+            "5S - Economia / Diritto Sport",
+            "4S - Economia / Diritto Sport",
+            "4O - Economia / Diritto Sport",
+            "3O - Economia / Diritto Sport",
+            "3O - Economia / Diritto Sport",
+            ""
+        ],
+        [
+            "",
+            "3O - Economia / Diritto Sport",
+            "5S - Economia / Diritto Sport",
+            "P - Pagamento",
+            "5O - Economia / Diritto Sport",
+            "4S - Economia / Diritto Sport",
+            "",
+            ""
+        ]
+    ],
+    "ARENA": [
+        [
+            "",
+            "P - Pagamento",
+            "1S - Matematica",
+            "2D - Matematica / Fisica",
+            "1I - Matematica / Fisica",
+            "1I - Matematica / Fisica"
+        ],
+        [
+            "",
+            "P - Pagamento",
+            "1S - Matematica",
+            "1I - Mathematics",
+            "2D - Matematica / Fisica",
+            "2D - Matematica / Fisica"
+        ],
+        [
+            "",
+            "",
+            "",
+            "2D - Matematica / Fisica",
+            "1S - Matematica",
+            "1S - Matematica"
+        ],
+        [
+            "1I - Mathematics",
+            "1I - Mathematics",
+            "1S - Matematica",
+            "",
+            "2D - Matematica / Fisica",
+            "2D - Matematica / Fisica"
+        ],
+        [
+            "2D - Matematica / Fisica",
+            "R - Ricevimenti",
+            "1I - Mathematics",
+            "1I - Mathematics",
+            "",
+            "",
+            "",
+            ""
+        ]
+    ],
+    "BAIOCCHI": [
+        [
+            "3B - Disegno / Storia Arte",
+            "",
+            "D - Disposizione",
+            "4B - Disegno / Storia Arte",
+            "3C - Disegno / Storia Arte",
+            "4C - Disegno / Storia Arte"
+        ],
+        [
+            "",
+            "4C - Disegno / Storia Arte",
+            "5B - Disegno / Storia Arte",
+            "",
+            "",
+            ""
+        ],
+        [
+            "",
+            "",
+            "D - Disposizione",
+            "1I - Disegno / Storia Arte",
+            "2B - Disegno / Storia Arte",
+            "3C - Disegno / Storia Arte"
+        ],
+        [
+            "4B - Disegno / Storia Arte",
+            "D - Disposizione",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "5B - Disegno / Storia Arte",
+            "1I - Disegno / Storia Arte",
+            "D - Disposizione",
+            "R - Ricevimenti",
+            "2B - Disegno / Storia Arte",
+            "3B - Disegno / Storia Arte",
+            "",
+            ""
+        ]
+    ],
+    "BARBATO": [
+        [
+            "",
+            "",
+            "5B - Inglese",
+            "1O - Inglese",
+            "2C - Inglese",
+            "2I - Inglese"
+        ],
+        [
+            "",
+            "2C - Inglese",
+            "D - Disposizione",
+            "1O - Inglese",
+            "1B - Inglese",
+            "2I - Inglese"
+        ],
+        [
+            "",
+            "",
+            "2C - Inglese",
+            "D - Disposizione",
+            "5B - Inglese",
+            ""
+        ],
+        [
+            "5B - Inglese",
+            "1O - Inglese",
+            "1B - Inglese",
+            "R - Ricevimenti",
+            "2I - Inglese",
+            ""
+        ],
+        [
+            "",
+            "",
+            "",
+            "",
+            "2I - Inglese",
+            "1B - Inglese",
+            "",
+            ""
+        ]
+    ],
+    "BATELLI": [
+        [
+            "5L - Filosofia / Storia",
+            "4I - Filosofia / Storia",
+            "3B - Filosofia / Storia",
+            "",
+            "",
+            ""
+        ],
+        [
+            "",
+            "",
+            "",
+            "4I - Filosofia / Storia",
+            "5I - Filosofia",
+            "5L - Filosofia / Storia"
+        ],
+        [
+            "5I - Filosofia",
+            "",
+            "5L - Filosofia / Storia",
+            "5L - Filosofia / Storia",
+            "3B - Filosofia / Storia",
+            "3B - Filosofia / Storia"
+        ],
+        [
+            "",
+            "",
+            "",
+            "R - Ricevimenti",
+            "4I - Filosofia / Storia",
+            "3B - Filosofia / Storia"
+        ],
+        [
+            "3B - Filosofia / Storia",
+            "5I - Filosofia",
+            "",
+            "5L - Filosofia / Storia",
+            "4I - Filosofia / Storia",
+            "4I - Filosofia / Storia",
+            "",
+            ""
+        ]
+    ],
+    "BATTAGLINI": [
+        [
+            "2B - GeoStoria",
+            "1I - Italiano / Latino",
+            "2S - Italiano",
+            "R - Ricevimenti",
+            "",
+            "3O - Italiano"
+        ],
+        [
+            "3O - Italiano",
+            "3O - Italiano",
+            "",
+            "",
+            "1I - Italiano / Latino",
+            "1I - Italiano / Latino"
+        ],
+        [
+            "",
+            "1I - Italiano / Latino",
+            "1I - Italiano / Latino",
+            "2B - GeoStoria",
+            "",
+            ""
+        ],
+        [
+            "",
+            "",
+            "1I - Italiano / Latino",
+            "2S - GeoStoria",
+            "2B - GeoStoria",
+            ""
+        ],
+        [
+            "",
+            "2S - Italiano",
+            "2S - GeoStoria",
+            "3O - Italiano",
+            "1I - Italiano / Latino",
+            "",
+            "",
+            ""
+        ]
+    ],
+    "BELLIZZI": [
+        [
+            "2S - Matematica/Fisica",
+            "2S - Matematica/Fisica",
+            "",
+            "2O - Matematica/Fisica",
+            "2O - Matematica/Fisica",
+            ""
+        ],
+        [
+            "",
+            "",
+            "",
+            "",
+            "R - Ricevimenti",
+            "1E - Fisica"
+        ],
+        [
+            "",
+            "",
+            "2O - Matematica/Fisica",
+            "",
+            "2S - Matematica/Fisica",
+            "2S - Matematica/Fisica"
+        ],
+        [
+            "2OS - Fisica",
+            "2S - Matematica/Fisica",
+            "2S - Matematica/Fisica",
+            "2O - Matematica/Fisica",
+            "2O - Matematica/Fisica",
+            ""
+        ],
+        [
+            "2O - Matematica/Fisica",
+            "2O - Matematica/Fisica",
+            "",
+            "2OS - Fisica",
+            "2S - Matematica/Fisica",
+            "1E - Fisica",
+            "",
+            ""
+        ]
+    ],
+    "BERTONI": [
+        [
+            "3L - IRC",
+            "R - Ricevimenti",
+            "5F - IRC",
+            "1E - IRC",
+            "P - Pagamento",
+            ""
+        ],
+        [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "3E - IRC",
+            "2L - IRC",
+            "3F - IRC",
+            "2S - IRC",
+            "P - Pagamento",
+            ""
+        ],
+        [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ]
+    ],
+    "BONUCCI": [
+        [
+            "4I - Matematica / Fisica",
+            "3E - Matematica",
+            "3E - Matematica",
+            "R - Ricevimenti",
+            "1D - Matematica / Fisica",
+            ""
+        ],
+        [
+            "1D - Matematica / Fisica",
+            "1D - Matematica / Fisica",
+            "4I - Physics",
+            "3E - Matematica",
+            "",
+            ""
+        ],
+        [
+            "4I - Matematica / Fisica",
+            "4I - Matematica / Fisica",
+            "3E",
+            "",
+            "",
+            ""
+        ],
+        [
+            "",
+            "",
+            "",
+            "1D - Matematica / Fisica",
+            "1D - Matematica / Fisica",
+            "4I - Matematica / Fisica"
+        ],
+        [
+            "4I - Matematica / Fisica",
+            "4I - Mathematics",
+            "1D - Matematica / Fisica",
+            "1D - Matematica / Fisica",
+            "",
+            "",
+            "",
+            ""
+        ]
+    ],
+    "CACI": [
+        [
+            "",
+            "",
+            "",
+            "",
+            "1O - Italiano/Geostoria",
+            "1O - Italiano/Geostoria"
+        ],
+        [
+            "1O - Italiano/Geostoria",
+            "1O - Italiano/Geostoria",
+            "2D - Italiano",
+            "2D - Italiano",
+            "",
+            ""
+        ],
+        [
+            "1O - Italiano/Geostoria",
+            "1O - Italiano/Geostoria",
+            "2D - Italiano",
+            "R - Ricevimenti",
+            "",
+            ""
+        ],
+        [
+            "2D - Italiano",
+            "",
+            "1O - Italiano/Geostoria",
+            "4C - Latino",
+            "2L - Italiano",
+            "2L - Italiano"
+        ],
+        [
+            "",
+            "2L - Italiano",
+            "2L - Italiano",
+            "",
+            "4C - Latino",
+            "4C - Latino",
+            "",
+            ""
+        ]
+    ],
+    "CALEPRICO": [
+        [
+            "",
+            "P - Pagamento",
+            "P - Pagamento",
+            "2OS - GeoStoria",
+            "1E - GeoStoria",
+            "P - Pagamento"
+        ],
+        [
+            "2C - GeoStoria",
+            "D - Disposizione",
+            "D - Disposizione",
+            "P - Pagamento",
+            "P - Pagamento",
+            ""
+        ],
+        [
+            "",
+            "P - Pagamento",
+            "P - Pagamento",
+            "D - Disposizione",
+            "D - Disposizione",
+            "2I - Potenziamento Latino"
+        ],
+        [
+            "1E - GeoStoria",
+            "",
+            "2C - GeoStoria",
+            "D - Disposizione",
+            "D - Disposizione",
+            "2OS - GeoStoria"
+        ],
+        [
+            "2C - GeoStoria",
+            "D - Disposizione",
+            "R - Ricevimenti",
+            "D - Disposizione",
+            "1E - GeoStoria",
+            "2OS - GeoStoria",
+            "",
+            ""
+        ]
+    ],
+    "CANOCCHI": [
+        [
+            "1D - GeoStoria",
+            "R - Ricevimenti",
+            "2D - GeoStoria",
+            "1C - Latino",
+            "1L - Latino",
+            "1L - Latino"
+        ],
+        [
+            "P - Pagamento",
+            "P - Pagamento",
+            "1C - GeoStoria",
+            "1C - Latino",
+            "P - Pagamento",
+            ""
+        ],
+        [
+            "",
+            "2I - Geography",
+            "1D - GeoStoria",
+            "1C - GeoStoria",
+            "2D - GeoStoria",
+            "P - Pagamento"
+        ],
+        [
+            "",
+            "P - Pagamento",
+            "P - Pagamento",
+            "P - Pagamento",
+            "1C - GeoStoria",
+            "2I - Geography"
+        ],
+        [
+            "1C - Latino",
+            "1L - Latino",
+            "2I - Geography",
+            "2D - GeoStoria",
+            "",
+            "1D - GeoStoria",
+            "",
+            ""
+        ]
+    ],
+    "CASSARA'": [
+        [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "",
+            "",
+            "D - Disposizione",
+            "D - Disposizione",
+            "D - Disposizione",
+            ""
+        ],
+        [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "",
+            "",
+            "D - Disposizione",
+            "D - Disposizione",
+            "D - Disposizione",
+            ""
+        ],
+        [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ]
+    ],
+    "CASTELLINI C": [
+        [
+            "",
+            "",
+            "",
+            "1S - GeoStoria",
+            "3L - Italiano / Latino",
+            "3L - Italiano / Latino"
+        ],
+        [
+            "",
+            "1S - GeoStoria",
+            "",
+            "3L - Italiano / Latino",
+            "3B - Latino",
+            "3B - Latino"
+        ],
+        [
+            "",
+            "3B - Latino",
+            "3D - Latino",
+            "R - Ricevimenti",
+            "3L - Italiano / Latino",
+            "3L - Italiano / Latino"
+        ],
+        [
+            "1S - GeoStoria",
+            "",
+            "3L - Italiano / Latino",
+            "3L - Italiano / Latino",
+            "3D - Latino",
+            "3D - Latino"
+        ],
+        [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ]
+    ],
+    "CASTELLINI F": [
+        [
+            "",
+            "5L - Italiano / Latino",
+            "2E - Italiano",
+            "2E - Italiano",
+            "2OS - Italiano",
+            "2OS - Italiano"
+        ],
+        [
+            "5L - Italiano / Latino",
+            "5L - Italiano / Latino",
+            "R - Ricevimenti",
+            "",
+            "",
+            ""
+        ],
+        [
+            "5L - Italiano / Latino",
+            "5L - Italiano / Latino",
+            "",
+            "2E - Italiano",
+            "2OS - Italiano",
+            ""
+        ],
+        [
+            "2E - Italiano",
+            "2OS - Italiano",
+            "",
+            "5L - Italiano / Latino",
+            "5L - Italiano / Latino",
+            "1E - Potenziamento Latino / Matematica"
+        ],
+        [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ]
+    ],
+    "CATENI": [
+        [
+            "3I - Filosofia / Storia",
+            "3F - Filosofia",
+            "5O - Filosofia / Storia",
+            "",
+            "5I - Storia",
+            "5S - Filosofia / Storia"
+        ],
+        [
+            "3F - Filosofia",
+            "",
+            "5S - Filosofia / Storia",
+            "5S - Filosofia / Storia",
+            "5O - Filosofia / Storia",
+            "3I - Filosofia / Storia"
+        ],
+        [
+            "",
+            "",
+            "",
+            "",
+            "3I - Filosofia / Storia",
+            "5O - Filosofia / Storia"
+        ],
+        [
+            "3F - Filosofia",
+            "R - Ricevimenti",
+            "5I - Storia",
+            "",
+            "",
+            ""
+        ],
+        [
+            "",
+            "",
+            "",
+            "5S - Filosofia / Storia",
+            "",
+            "5O - Filosofia / Storia",
+            "3I - Filosofia / Storia",
+            "3I - Filosofia / Storia"
+        ]
+    ],
+    "CEFARIELLO": [
+        [
+            "5I - Scienze Motorie",
+            "5I - Scienze Motorie",
+            "R - Ricevimenti",
+            "P - Pagamento",
+            "5L - Scienze Motorie",
+            "5L - Scienze Motorie"
+        ],
+        [
+            "2I - Scienze Motorie",
+            "2I - Scienze Motorie",
+            "2L - Scienze Motorie",
+            "2L - Scienze Motorie",
+            "",
+            ""
+        ],
+        [
+            "",
+            "1S - Scienze Motorie",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "3I - Scienze Motorie",
+            "3I - Scienze Motorie",
+            "4I - Scienze Motorie",
+            "4I - Scienze Motorie",
+            "",
+            ""
+        ],
+        [
+            "1S - Scienze Motorie",
+            "1S - Discipline Sportive",
+            "1S - Discipline Sportive",
+            "1S - Discipline Sportive",
+            "1S - Discipline Sportive",
+            "",
+            "",
+            ""
+        ]
+    ],
+    "CHERUBINI": [
+        [
+            "3D - Italiano",
+            "3B - Italiano",
+            "R - Ricevimenti",
+            "2B - Italiano / Latino",
+            "",
+            ""
+        ],
+        [
+            "2B - Italiano / Latino",
+            "2B - Italiano / Latino",
+            "",
+            "3D - Italiano",
+            "3D - Italiano",
+            ""
+        ],
+        [
+            "2B - Italiano / Latino",
+            "2B - Italiano / Latino",
+            "3B - Italiano",
+            "3B - Italiano",
+            "",
+            ""
+        ],
+        [
+            "2B - Italiano / Latino",
+            "3B - Italiano",
+            "2D - Latino",
+            "2D - Latino",
+            "",
+            ""
+        ],
+        [
+            "3D - Italiano",
+            "2B - Italiano / Latino",
+            "2D - Latino",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ]
+    ],
+    "CIACCI": [
+        [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "",
+            "2L - Inglese",
+            "3L - Inglese",
+            "4B - Inglese",
+            "5L - Inglese",
+            ""
+        ],
+        [
+            "3L - Inglese",
+            "",
+            "2L - Inglese",
+            "",
+            "4B - Inglese",
+            "5L - Inglese"
+        ],
+        [
+            "3L - Inglese",
+            "5L - Inglese",
+            "R - Ricevimenti",
+            "",
+            "",
+            ""
+        ],
+        [
+            "2L - Inglese",
+            "3L - Inglese",
+            "",
+            "4B - Inglese",
+            "2L - Inglese",
+            "5L - Inglese",
+            "",
+            ""
+        ]
+    ],
+    "CINCINNATO": [
+        [
+            "2OS - Inglese",
+            "1S - Inglese",
+            "",
+            "1I - Inglese",
+            "4C - Inglese",
+            "3B - Inglese"
+        ],
+        [
+            "4C - Inglese",
+            "3B - Inglese",
+            "1I - Inglese",
+            "R - Ricevimenti",
+            "D - Disposizione",
+            "1S - Inglese"
+        ],
+        [
+            "2OS - Inglese",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "3B - Inglese",
+            "1S - Inglese",
+            "D - Disposizione",
+            "",
+            "1I - Inglese",
+            ""
+        ],
+        [
+            "1I - Inglese",
+            "4C - Inglese",
+            "2OS - Inglese",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ]
+    ],
+    "CIPRO": [
+        [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "",
+            "",
+            "",
+            "",
+            "5S - IRC",
+            "3O - IRC"
+        ],
+        [
+            "5O - IRC",
+            "R - Ricevimenti",
+            "2I - IRC",
+            "2O - IRC",
+            "5L - IRC",
+            ""
+        ],
+        [
+            "",
+            "",
+            "4S - IRC",
+            "1I - IRC",
+            "",
+            ""
+        ],
+        [
+            "",
+            "",
+            "",
+            "4O - IRC",
+            "5I - IRC",
+            "3I - IRC",
+            "3S - IRC",
+            "4I - IRC"
+        ]
+    ],
+    "COMBS": [
+        [
+            "1S - English Conversation",
+            "R - Ricevimenti",
+            "2L - Geography",
+            "2L - Geography",
+            "4I - English Conversation",
+            ""
+        ],
+        [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "",
+            "2I - English Conversation",
+            "",
+            "",
+            "2I - English Conversation",
+            "1E/1O - English Conversation"
+        ],
+        [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ]
+    ],
+    "COVINO": [
+        [
+            "",
+            "",
+            "R",
+            "4E - Matematica",
+            "5E - Matematica / Fisica",
+            "4F - Matematica / Fisica"
+        ],
+        [
+            "4F - Matematica / Fisica",
+            "4F - Matematica / Fisica",
+            "",
+            "4E - Matematica",
+            "5E - Matematica / Fisica",
+            "5E - Matematica / Fisica"
+        ],
+        [
+            "",
+            "5E - Matematica / Fisica",
+            "4E - Matematica",
+            "4E - Matematica",
+            "4F - Matematica / Fisica",
+            "4F - Matematica / Fisica"
+        ],
+        [
+            "",
+            "",
+            "P - Pagamento",
+            "4F - Matematica / Fisica",
+            "5E - Matematica / Fisica",
+            "5E - Matematica / Fisica"
+        ],
+        [
+            "5E - Matematica / Fisica",
+            "4F - Matematica / Fisica",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ]
+    ],
+    "D'ETTORRE": [
+        [
+            "4E - Filosofia / Storia",
+            "4E - Filosofia / Storia",
+            "4C - Filosofia",
+            "",
+            "",
+            ""
+        ],
+        [
+            "4E - Filosofia / Storia",
+            "",
+            "",
+            "5E - Filosofia / Storia",
+            "3C - Filosofia / Storia",
+            "3C - Filosofia / Storia"
+        ],
+        [
+            "4C - Filosofia",
+            "3C - Filosofia / Storia",
+            "5E - Filosofia / Storia",
+            "5E - Filosofia / Storia",
+            "4E - Filosofia / Storia",
+            ""
+        ],
+        [
+            "5E - Filosofia / Storia",
+            "3C - Filosofia / Storia",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "4C - Filosofia",
+            "R - Ricevimenti",
+            "4E - Filosofia / Storia",
+            "5E - Filosofia / Storia",
+            "",
+            "3C - Filosofia / Storia",
+            "",
+            ""
+        ]
+    ],
+    "DA POZZO": [
+        [
+            "",
+            "3D - Scienze Naturali",
+            "3L - Scienze Naturali",
+            "5F - Scienze Naturali",
+            "1B - Scienze Naturali",
+            "4D - Scienze Naturali"
+        ],
+        [
+            "",
+            "5D - Scienze Naturali",
+            "5F - Scienze Naturali",
+            "D - Disposizione",
+            "",
+            ""
+        ],
+        [
+            "5D - Scienze Naturali",
+            "R - Ricevimenti",
+            "1B",
+            "5F - Scienze Naturali",
+            "D - Disposizione",
+            ""
+        ],
+        [
+            "4D - Scienze Naturali",
+            "3L - Scienze Naturali",
+            "3D - Scienze Naturali",
+            "",
+            "",
+            ""
+        ],
+        [
+            "",
+            "5D - Scienze Naturali",
+            "4D - Scienze Naturali",
+            "3L - Scienze Naturali",
+            "3D - Scienze Naturali",
+            "",
+            "",
+            ""
+        ]
+    ],
+    "DI DOMENICO": [
+        [
+            "",
+            "4D - Filosofia / Storia",
+            "4D - Filosofia / Storia",
+            "3L - Filosofia / Storia",
+            "P - Pagamento",
+            "5D - Filosofia / Storia"
+        ],
+        [
+            "",
+            "",
+            "",
+            "",
+            "3L - Filosofia / Storia",
+            "3L - Filosofia / Storia"
+        ],
+        [
+            "",
+            "",
+            "3L - Filosofia / Storia",
+            "3D - Filosofia",
+            "4D - Filosofia / Storia",
+            ""
+        ],
+        [
+            "",
+            "3D - Filosofia",
+            "R - Ricevimenti",
+            "4D - Filosofia / Storia",
+            "5D - Filosofia / Storia",
+            "5D - Filosofia / Storia"
+        ],
+        [
+            "",
+            "3D - Filosofia",
+            "3L - Filosofia / Storia",
+            "4D - Filosofia / Storia",
+            "5D - Filosofia / Storia",
+            "5D - Filosofia / Storia",
+            "",
+            ""
+        ]
+    ],
+    "DI GIOIA": [
+        [
+            "5F - Italiano / Latino",
+            "5F - Italiano / Latino",
+            "2O - GeoStoria",
+            "",
+            "1S - Italiano",
+            "1S - Italiano"
+        ],
+        [
+            "",
+            "",
+            "4O - Italiano",
+            "5F - Italiano / Latino",
+            "1S - Italiano",
+            ""
+        ],
+        [
+            "2O - GeoStoria",
+            "5F - Italiano / Latino",
+            "1S - Italiano",
+            "",
+            "4O - Italiano",
+            "4O - Italiano"
+        ],
+        [
+            "",
+            "",
+            "",
+            "",
+            "5F - Italiano / Latino",
+            "5F - Italiano / Latino"
+        ],
+        [
+            "",
+            "",
+            "",
+            "2O - GeoStoria",
+            "R - Ricevimenti",
+            "5F - Italiano / Latino",
+            "4O - Italiano",
+            ""
+        ]
+    ],
+    "DI RISIO": [
+        [
+            "3F - Italiano / Latino",
+            "1B - Italiano / Latino",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "",
+            "4S - Italiano",
+            "1B - Italiano / Latino",
+            "1B - Italiano / Latino",
+            "3F - Italiano / Latino",
+            "3F - Italiano / Latino"
+        ],
+        [
+            "3F - Italiano / Latino",
+            "4S - Italiano",
+            "4S - Italiano",
+            "1B - Italiano / Latino",
+            "1B - Italiano / Latino",
+            ""
+        ],
+        [
+            "",
+            "",
+            "",
+            "",
+            "3F - Italiano / Latino",
+            "3F - Italiano / Latino"
+        ],
+        [
+            "3F - Italiano / Latino",
+            "R - Ricevimenti",
+            "1B - Italiano / Latino",
+            "1B - Matematica / Fisica",
+            "4S - Italiano",
+            "",
+            "",
+            ""
+        ]
+    ],
+    "DONNARUMMA": [
+        [
+            "",
+            "4I",
+            "4I",
+            "4I",
+            "",
+            ""
+        ],
+        [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "",
+            "",
+            "",
+            "4I",
+            "4I",
+            "4I"
+        ],
+        [
+            "",
+            "R - Ricevimenti",
+            "",
+            "",
+            "4I",
+            "4I"
+        ],
+        [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "4I",
+            "",
+            ""
+        ]
+    ],
+    "EZIO": [
+        [
+            "2E - Fisica",
+            "3I - Physics",
+            "3O - Matematica / Fisica",
+            "3O - Matematica / Fisica",
+            "",
+            ""
+        ],
+        [
+            "4O - Fisica",
+            "2E - Fisica",
+            "3O - Matematica / Fisica",
+            "3S - Fisica",
+            "",
+            ""
+        ],
+        [
+            "",
+            "",
+            "",
+            "3I - Fisica",
+            "3S - Fisica",
+            ""
+        ],
+        [
+            "3O - Matematica / Fisica",
+            "3O - Matematica / Fisica",
+            "R - Ricevimenti",
+            "4O - Fisica",
+            "",
+            ""
+        ],
+        [
+            "3I - Fisica",
+            "3S - Fisica",
+            "4O - Fisica",
+            "",
+            "3O - Matematica / Fisica",
+            "3O - Matematica / Fisica",
+            "",
+            ""
+        ]
+    ],
+    "FETI": [
+        [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "3E - Filosofia / Storia",
+            "4O - Filosofia / Storia",
+            "3D - Storia",
+            "",
+            "",
+            "3O/4E - Alternativa"
+        ],
+        [
+            "",
+            "",
+            "3F/5D - Alternativa",
+            "4O - Filosofia / Storia",
+            "3E - Filosofia / Storia",
+            "3E - Filosofia / Storia"
+        ],
+        [
+            "",
+            "",
+            "4S - Alternativa",
+            "",
+            "1S - Alternativa",
+            "1L - Alternativa"
+        ],
+        [
+            "4O - Filosofia / Storia",
+            "4O - Filosofia / Storia",
+            "R - Ricevimenti",
+            "3D - Storia",
+            "3E - Filosofia / Storia",
+            "3E - Filosofia / Storia",
+            "",
+            ""
+        ]
+    ],
+    "FINESCHI": [
+        [
+            "3O - Scienze Naturali",
+            "3S - Scienze Naturali",
+            "",
+            "",
+            "D - Disposizione",
+            "2O - Scienze Naturali"
+        ],
+        [
+            "2L - Scienze Naturali",
+            "3S - Scienze Naturali",
+            "5I - Scienze Naturali",
+            "4O - Scienze Naturali",
+            "",
+            ""
+        ],
+        [
+            "4O - Scienze Naturali",
+            "2O - Scienze Naturali",
+            "R - Ricevimenti",
+            "2L - Scienze Naturali",
+            "",
+            ""
+        ],
+        [
+            "4O - Scienze Naturali",
+            "5I - Scienze Naturali",
+            "3O - Scienze Naturali",
+            "",
+            "",
+            ""
+        ],
+        [
+            "",
+            "",
+            "",
+            "",
+            "3S - Scienze Naturali",
+            "2O - Scienze Naturali",
+            "3O - Scienze Naturali",
+            "5I - Scienze Naturali"
+        ]
+    ],
+    "FONZI": [
+        [
+            "",
+            "3O - Inglese",
+            "R - Ricevimenti",
+            "4I - Inglese",
+            "4E - Inglese",
+            "5I - Inglese"
+        ],
+        [
+            "3I - Inglese",
+            "4I - Inglese",
+            "4E - Inglese",
+            "5I - Inglese",
+            "1D - Inglese",
+            ""
+        ],
+        [
+            "",
+            "",
+            "",
+            "4I - Inglese",
+            "",
+            "3I - Inglese"
+        ],
+        [
+            "5I - Inglese",
+            "4E - Inglese",
+            "1D - Inglese",
+            "",
+            "3I - Inglese",
+            "3O - Inglese"
+        ],
+        [
+            "1D - Inglese",
+            "3I - Inglese",
+            "3O - Inglese",
+            "4I - Inglese",
+            "",
+            "5I - Inglese",
+            "",
+            ""
+        ]
+    ],
+    "FRANCI": [
+        [
+            "4C - Storia",
+            "4B - Filosofia / Storia",
+            "3F - Storia",
+            "",
+            "3O - Filosofia / Storia",
+            ""
+        ],
+        [
+            "",
+            "",
+            "",
+            "3O - Filosofia / Storia",
+            "3O - Filosofia / Storia",
+            "5B - Filosofia / Storia"
+        ],
+        [
+            "4B - Filosofia / Storia",
+            "4B - Filosofia / Storia",
+            "R - Ricevimenti",
+            "5B - Filosofia / Storia",
+            "",
+            ""
+        ],
+        [
+            "4C - Storia",
+            "3F - Storia",
+            "",
+            "4B - Filosofia / Storia",
+            "5B - Filosofia / Storia",
+            "5B - Filosofia / Storia"
+        ],
+        [
+            "3O - Filosofia / Storia",
+            "5B - Filosofia / Storia",
+            "4B - Filosofia / Storia",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ]
+    ],
+    "FRUSCIANTE": [
+        [
+            "3E - Disegno / Storia Arte",
+            "D - Disposizione",
+            "2I - Disegno / Storia Arte",
+            "",
+            "",
+            ""
+        ],
+        [
+            "4I - Disegno / Storia Arte",
+            "5E - Disegno / Storia Arte",
+            "R - Ricevimenti",
+            "",
+            "",
+            ""
+        ],
+        [
+            "3I - Disegno / Storia Arte",
+            "4E - Disegno / Storia Arte",
+            "D - Disposizione",
+            "",
+            "",
+            ""
+        ],
+        [
+            "4E - Disegno / Storia Arte",
+            "",
+            "2E - Disegno / Storia Arte",
+            "5E - Disegno / Storia Arte",
+            "D - Disposizione",
+            "3I - Disegno / Storia Arte"
+        ],
+        [
+            "2E - Disegno / Storia Arte",
+            "3E - Disegno / Storia Arte",
+            "4I - Disegno / Storia Arte",
+            "2I - Disegno / Storia Arte",
+            "D - Disposizione",
+            "",
+            "",
+            ""
+        ]
+    ],
+    "GAGE": [
+        [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "1L",
+            "",
+            "2L",
+            "2L",
+            "5I",
+            ""
+        ],
+        [
+            "",
+            "4I",
+            "5I",
+            "1L",
+            "R",
+            "2L",
+            "",
+            ""
+        ]
+    ],
+    "GAGGI": [
+        [
+            "3C - Italiano / Latino",
+            "2C - Italiano / Latino",
+            "2C - Italiano / Latino",
+            "",
+            "",
+            ""
+        ],
+        [
+            "3C - Italiano / Latino",
+            "3C - Italiano / Latino",
+            "R - Ricevimenti",
+            "4C - Italiano",
+            "",
+            ""
+        ],
+        [
+            "2C - Italiano / Latino",
+            "2C - Italiano / Latino",
+            "4C - Italiano",
+            "4C - Italiano",
+            "3C - Italiano / Latino",
+            ""
+        ],
+        [
+            "3C - Italiano / Latino",
+            "C - Collaborazione",
+            "4C - Italiano",
+            "2C - Italiano / Latino",
+            "2C - Italiano / Latino",
+            ""
+        ],
+        [
+            "3C - Italiano / Latino",
+            "3C - Italiano / Latino",
+            "C - Collaborazione",
+            "2C - Italiano / Latino",
+            "",
+            "",
+            "",
+            ""
+        ]
+    ],
+    "GAMBETTI": [
+        [
+            "2C - Disegno / Storia Arte",
+            "1E - Disegno / Storia Arte",
+            "D - Disposizione",
+            "",
+            "",
+            ""
+        ],
+        [
+            "",
+            "3F - Disegno / Storia Arte",
+            "1D - Disegno / Storia Arte",
+            "D - Disposizione",
+            "D - Disposizione",
+            "5F - Disegno / Storia Arte"
+        ],
+        [
+            "2L - Disegno / Storia Arte",
+            "D - Disposizione",
+            "R - Ricevimenti",
+            "P - Pagamento",
+            "P - Pagamento",
+            ""
+        ],
+        [
+            "5F - Disegno / Storia Arte",
+            "1L - Disegno / Storia Arte",
+            "1E - Disegno / Storia Arte",
+            "P - Pagamento",
+            "P - Pagamento",
+            ""
+        ],
+        [
+            "1L - Disegno / Storia Arte",
+            "",
+            "3F - Disegno / Storia Arte",
+            "2L - Disegno / Storia Arte",
+            "1D - Disegno / Storia Arte",
+            "2C - Disegno / Storia Arte",
+            "",
+            ""
+        ]
+    ],
+    "GENTILE/D'ASCOLI": [
+        [
+            "",
+            "1D - Italiano / Latino",
+            "1D - Italiano / Latino",
+            "5B - Latino",
+            "D - Disposizione",
+            "4B - Latino"
+        ],
+        [
+            "4B - Latino",
+            "4B - Latino",
+            "R - Ricevimenti",
+            "",
+            "3S - Italiano",
+            "3S - Italiano"
+        ],
+        [
+            "5B",
+            "5B - Latino",
+            "",
+            "1D - Italiano / Latino",
+            "1D - Italiano / Latino",
+            "3S - Italiano"
+        ],
+        [
+            "1D - Italiano / Latino",
+            "1D - Italiano / Latino",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "3S - Italiano",
+            "1D - Italiano / Latino",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ]
+    ],
+    "GIGANTINO": [
+        [
+            "",
+            "",
+            "",
+            "D - Disposizione",
+            "1C - Scienze Naturali",
+            ""
+        ],
+        [
+            "",
+            "1C - Scienze Naturali",
+            "R - Ricevimenti",
+            "2C - Scienze Naturali",
+            "",
+            ""
+        ],
+        [
+            "2I - Scienze Naturali",
+            "D - Disposizione",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "",
+            "",
+            "",
+            "D - Disposizione",
+            "2C - Scienze Naturali",
+            "2I - Scienze Naturali",
+            "",
+            ""
+        ]
+    ],
+    "GIORDANI": [
+        [
+            "",
+            "",
+            "",
+            "D - Disposizione",
+            "2E - Matematica",
+            "2E - Matematica"
+        ],
+        [
+            "1E - Matematica",
+            "1E - Matematica",
+            "2E - Matematica",
+            "2E - Matematica",
+            "",
+            ""
+        ],
+        [
+            "2E - Matematica",
+            "2OS - Matematica",
+            "2OS - Matematica",
+            "",
+            "",
+            ""
+        ],
+        [
+            "R - Ricevimenti",
+            "2E - Matematica",
+            "2OS - Matematica",
+            "",
+            "1E - Matematica",
+            "1E - Potenziamento Latino / Matematica"
+        ],
+        [
+            "2OS - Matematica",
+            "2OS - Matematica",
+            "1E - Matematica",
+            "1E - Matematica",
+            "",
+            "",
+            "",
+            ""
+        ]
+    ],
+    "GUASCONI": [
+        [
+            "1O - Scienze Naturali",
+            "2D - Scienze Naturali",
+            "2OS - Scienze Naturali",
+            "",
+            "",
+            ""
+        ],
+        [
+            "1S - Scienze Naturali",
+            "D - Disposizione",
+            "5O - Scienze Naturali",
+            "1D - Scienze Naturali",
+            "1O - Scienze Naturali",
+            ""
+        ],
+        [
+            "2D - Scienze Naturali",
+            "D - Disposizione",
+            "1O - Scienze Naturali",
+            "1S - Scienze Naturali",
+            "5O - Scienze Naturali",
+            ""
+        ],
+        [
+            "",
+            "",
+            "",
+            "1S - Scienze Naturali",
+            "2OS - Scienze Naturali",
+            "1D - Scienze Naturali"
+        ],
+        [
+            "",
+            "",
+            "",
+            "",
+            "2OS - Scienze Naturali",
+            "R - Ricevimenti",
+            "5O - Scienze Naturali",
+            ""
+        ]
+    ],
+    "GUERRINI": [
+        [
+            "",
+            "3C - Matematica / Fisica",
+            "3C - Matematica / Fisica",
+            "2C - Matematica / Fisica",
+            "",
+            ""
+        ],
+        [
+            "5O - Fisica",
+            "R - Ricevimenti",
+            "2C - Matematica / Fisica",
+            "3C - Matematica / Fisica",
+            "",
+            ""
+        ],
+        [
+            "3C - Matematica / Fisica",
+            "",
+            "5O - Fisica",
+            "2C - Matematica / Fisica",
+            "2C - Matematica / Fisica",
+            "2E - Potenziamento Fisica"
+        ],
+        [
+            "",
+            "2C - Matematica / Fisica",
+            "3C - Matematica / Fisica",
+            "3C - Matematica / Fisica",
+            "",
+            ""
+        ],
+        [
+            "5O - Fisica",
+            "2C - Matematica / Fisica",
+            "2C - Matematica / Fisica",
+            "",
+            "3C - Matematica / Fisica",
+            "",
+            "",
+            ""
+        ]
+    ],
+    "GUIDI": [
+        [
+            "C - Collaborazione",
+            "C - Collaborazione",
+            "C - Collaborazione",
+            "C - Collaborazione",
+            "",
+            ""
+        ],
+        [
+            "5F - Matematica / Fisica",
+            "5F - Matematica / Fisica",
+            "",
+            "R - Ricevimenti",
+            "C - Collaborazione",
+            ""
+        ],
+        [
+            "",
+            "4O - Matematica",
+            "C - Collaborazione",
+            "",
+            "5F - Matematica / Fisica",
+            "5F - Matematica / Fisica"
+        ],
+        [
+            "",
+            "",
+            "5F - Matematica / Fisica",
+            "5F - Matematica / Fisica",
+            "4O - Matematica",
+            "4O - Matematica"
+        ],
+        [
+            "",
+            "",
+            "C - Collaborazione",
+            "5F - Matematica / Fisica",
+            "4O - Matematica",
+            "",
+            "",
+            ""
+        ]
+    ],
+    "LAGHI": [
+        [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "4F - Disegno / Storia Arte",
+            "3L - Disegno / Storia Arte",
+            "R - Ricevimenti",
+            "5I - Disegno / Storia Arte",
+            "",
+            ""
+        ],
+        [
+            "4F - Disegno / Storia Arte",
+            "1C - Disegno / Storia Arte",
+            "5L - Disegno / Storia Arte",
+            "5I - Disegno / Storia Arte",
+            "",
+            ""
+        ],
+        [
+            "3L - Disegno / Storia Arte",
+            "1C - Disegno / Storia Arte",
+            "5L - Disegno / Storia Arte",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ]
+    ],
+    "TADDEI/LO GRASSO": [
+        [
+            "5S - Matematica / Fisica",
+            "P - Pagamento",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "5S - Matematica / Fisica",
+            "5S - Matematica / Fisica",
+            "",
+            "1S - Fisica",
+            "4S - Matematica / Fisica",
+            "4S - Matematica / Fisica"
+        ],
+        [
+            "1S - Fisica",
+            "R - Ricevimenti",
+            "",
+            "1L - Fisica",
+            "4S - Matematica / Fisica",
+            "4S - Matematica / Fisica"
+        ],
+        [
+            "",
+            "5S - Matematica / Fisica",
+            "5S - Matematica / Fisica",
+            "4S - Matematica / Fisica",
+            "P - Pagamento",
+            ""
+        ],
+        [
+            "",
+            "",
+            "4S - Matematica / Fisica",
+            "4S - Matematica / Fisica",
+            "1L - Fisica",
+            "5S - Matematica / Fisica",
+            "5S - Matematica / Fisica",
+            ""
+        ]
+    ],
+    "MACHETTI": [
+        [
+            "",
+            "4F - Italiano / Latino",
+            "4F - Italiano / Latino",
+            "5I - Italiano / Latino",
+            "5O - Italiano",
+            "5O - Italiano"
+        ],
+        [
+            "5I - Italiano / Latino",
+            "5I - Italiano / Latino",
+            "4F - Italiano / Latino",
+            "4F - Italiano / Latino",
+            "",
+            ""
+        ],
+        [
+            "",
+            "",
+            "",
+            "R - Ricevimenti",
+            "5I - Italiano / Latino",
+            "5I - Italiano / Latino"
+        ],
+        [
+            "",
+            "4F - Italiano / Latino",
+            "4F - Italiano / Latino",
+            "",
+            "",
+            "5I - Italiano / Latino"
+        ],
+        [
+            "5I - Italiano / Latino",
+            "5O - Italiano",
+            "5O - Italiano",
+            "4F - Italiano / Latino",
+            "",
+            "",
+            "",
+            ""
+        ]
+    ],
+    "MANGO": [
+        [
+            "",
+            "D - Disposizione",
+            "5S - Inglese",
+            "4D - Inglese",
+            "",
+            ""
+        ],
+        [
+            "",
+            "",
+            "3C - Inglese",
+            "R - Ricevimenti",
+            "1E - Inglese",
+            "5S - Inglese"
+        ],
+        [
+            "",
+            "",
+            "2E - Inglese",
+            "D - Disposizione",
+            "1E - Inglese",
+            "4D - Inglese"
+        ],
+        [
+            "",
+            "1E - Inglese",
+            "4D - Inglese",
+            "",
+            "3C - Inglese",
+            "2E - Inglese"
+        ],
+        [
+            "",
+            "",
+            "D - Disposizione",
+            "3C - Inglese",
+            "5S - Inglese",
+            "2E - Inglese",
+            "",
+            ""
+        ]
+    ],
+    "MASI": [
+        [
+            "2L - Matematica / Fisica",
+            "2L - Matematica / Fisica",
+            "5I - Matematica / Fisica",
+            "2I - Matematica / Fisica",
+            "2I - Matematica / Fisica",
+            ""
+        ],
+        [
+            "",
+            "",
+            "",
+            "",
+            "2I - Matematica / Fisica",
+            "5I - Matematica / Fisica"
+        ],
+        [
+            "",
+            "5I - Matematica / Fisica",
+            "5I - Matematica / Fisica",
+            "R - Ricevimenti",
+            "2L - Matematica / Fisica",
+            "2L - Physics"
+        ],
+        [
+            "2I - Matematica / Fisica",
+            "2I - Matematica / Fisica",
+            "2L - Matematica / Fisica",
+            "2L - Physics",
+            "5I - Matematica / Fisica",
+            ""
+        ],
+        [
+            "2I - Mathematics",
+            "2I - Physics",
+            "5I - Mathematics",
+            "5I - Physics",
+            "",
+            "2L - Mathematics",
+            "",
+            ""
+        ]
+    ],
+    "MATTERA": [
+        [
+            "1I - Computer Sciences",
+            "3I - Mathematics",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "3L - Mathematics",
+            "3L - Physics",
+            "4I - Physics",
+            "1I - Mathematics",
+            "",
+            ""
+        ],
+        [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "",
+            "5L - Mathematics",
+            "3I - Mathematics",
+            "1I - Mathematics",
+            "R - Ricevimenti",
+            "1L - Computer Sciences",
+            "5L - Physics",
+            ""
+        ]
+    ],
+    "MAZZETTI": [
+        [
+            "P - Pagamento",
+            "R - Ricevimenti",
+            "1L - Inglese",
+            "3E - Inglese",
+            "2S - Inglese",
+            "5E - Inglese"
+        ],
+        [
+            "4S - Inglese",
+            "1L - Inglese",
+            "3E - Inglese",
+            "",
+            "",
+            ""
+        ],
+        [
+            "5E - Inglese",
+            "2S - Inglese",
+            "1L - Inglese",
+            "",
+            "",
+            ""
+        ],
+        [
+            "2S - Inglese",
+            "D - Disposizione",
+            "",
+            "D - Disposizione",
+            "4S - Inglese",
+            "3E - Inglese"
+        ],
+        [
+            "4S - Inglese",
+            "5E - Inglese",
+            "1L - Inglese",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ]
+    ],
+    "MENTUCCIA": [
+        [
+            "5D - Inglese",
+            "",
+            "3S - Inglese",
+            "5O - Inglese",
+            "2D - Inglese",
+            ""
+        ],
+        [
+            "3D - Inglese",
+            "5O - Inglese",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "3D - Inglese",
+            "5D",
+            "3S - Inglese",
+            "",
+            "2O - Inglese",
+            ""
+        ],
+        [
+            "3D - Inglese",
+            "2D - Inglese",
+            "2O - Inglese",
+            "R - Ricevimenti",
+            "",
+            ""
+        ],
+        [
+            "5D - Inglese",
+            "2D - Inglese",
+            "",
+            "5O - Inglese",
+            "2O - Inglese",
+            "3S - Inglese",
+            "",
+            ""
+        ]
+    ],
+    "MESSINA": [
+        [
+            "",
+            "",
+            "",
+            "R - Ricevimenti",
+            "4F - Inglese",
+            "2B - Inglese"
+        ],
+        [
+            "",
+            "",
+            "",
+            "3F - Inglese",
+            "5F - Inglese",
+            "4O - Inglese"
+        ],
+        [
+            "5F - Inglese",
+            "3F - Inglese",
+            "",
+            "4F - Inglese",
+            "1C - Inglese",
+            "2B - Inglese"
+        ],
+        [
+            "1C - Inglese",
+            "4O - Inglese",
+            "3F - Inglese",
+            "2B - Inglese",
+            "",
+            ""
+        ],
+        [
+            "",
+            "",
+            "5F - Inglese",
+            "1C - Inglese",
+            "4F - Inglese",
+            "4O - Inglese",
+            "",
+            ""
+        ]
+    ],
+    "MUTARELLI": [
+        [
+            "5B - Matematica / Fisica",
+            "5B - Matematica / Fisica",
+            "1B - Matematica / Fisica",
+            "1L - Matematica",
+            "",
+            ""
+        ],
+        [
+            "",
+            "1B - Matematica / Fisica",
+            "R - Ricevimenti",
+            "5B - Matematica / Fisica",
+            "1L - Matematica",
+            "1L - Matematica"
+        ],
+        [
+            "1B - Matematica / Fisica",
+            "1B - Matematica / Fisica",
+            "5B - Matematica / Fisica",
+            "P - Pagamento",
+            "",
+            ""
+        ],
+        [
+            "1L - Mathematics",
+            "5B - Matematica / Fisica",
+            "5B - Matematica / Fisica",
+            "",
+            "1B - Matematica / Fisica",
+            "1B - Matematica / Fisica"
+        ],
+        [
+            "",
+            "1B - Matematica / Fisica",
+            "5B - Matematica / Fisica",
+            "1L - Mathematics",
+            "",
+            "",
+            "",
+            ""
+        ]
+    ],
+    "NANNETTI": [
+        [
+            "",
+            "",
+            "3D - Scienze Motorie",
+            "3D - Scienze Motorie",
+            "5B - Scienze Motorie",
+            "5B - Scienze Motorie"
+        ],
+        [
+            "",
+            "",
+            "2B - Scienze Motorie",
+            "2B - Scienze Motorie",
+            "2C - Scienze Motorie",
+            "2C - Scienze Motorie"
+        ],
+        [
+            "",
+            "",
+            "3C - Scienze Motorie",
+            "3C - Scienze Motorie",
+            "1I - Scienze Motorie",
+            "1I - Scienze Motorie"
+        ],
+        [
+            "",
+            "",
+            "",
+            "",
+            "4C - Scienze Motorie",
+            "4C - Scienze Motorie"
+        ],
+        [
+            "4B - Scienze Motorie",
+            "4B - Scienze Motorie",
+            "3B - Scienze Motorie",
+            "3B - Scienze Motorie",
+            "R - Ricevimenti",
+            "",
+            "",
+            ""
+        ]
+    ],
+    "PARIGI": [
+        [
+            "",
+            "",
+            "",
+            "4F",
+            "C - Collaborazione",
+            ""
+        ],
+        [
+            "",
+            "C - Collaborazione",
+            "R - Ricevimenti",
+            "C - Collaborazione",
+            "C - Collaborazione",
+            ""
+        ],
+        [
+            "C - Collaborazione",
+            "C - Collaborazione",
+            "4F - Scienze Naturali",
+            "4S - Scienze Naturali",
+            "",
+            ""
+        ],
+        [
+            "C - Collaborazione",
+            "C - Collaborazione",
+            "C - Collaborazione",
+            "",
+            "",
+            "4S - Scienze Naturali"
+        ],
+        [
+            "",
+            "",
+            "4F - Scienze Naturali",
+            "C - Collaborazione",
+            "C - Collaborazione",
+            "C - Collaborazione",
+            "4S - Scienze Naturali",
+            ""
+        ]
+    ],
+    "PASQUI": [
+        [
+            "",
+            "",
+            "1E - Scienze Naturali",
+            "",
+            "3E - Scienze Naturali",
+            "4I - Scienze Naturali"
+        ],
+        [
+            "1I - Scienze Naturali",
+            "R - Ricevimenti",
+            "5E - Scienze Naturali",
+            "",
+            "",
+            ""
+        ],
+        [
+            "4E - Scienze Naturali",
+            "3E - Scienze Naturali",
+            "4I - Scienze Naturali",
+            "",
+            "2E - Scienze Naturali",
+            "5E - Scienze Naturali"
+        ],
+        [
+            "",
+            "",
+            "",
+            "1E - Scienze Naturali",
+            "3E - Scienze Naturali",
+            "4E - Scienze Naturali"
+        ],
+        [
+            "",
+            "",
+            "5E - Scienze Naturali",
+            "4E - Scienze Naturali",
+            "2E - Scienze Naturali",
+            "1I - Geography",
+            "4I - Scienze Naturali",
+            ""
+        ]
+    ],
+    "PELLEGRINI": [
+        [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "",
+            "",
+            "R - Ricevimenti",
+            "1O - IRC",
+            "1S - IRC",
+            "1L - IRC"
+        ],
+        [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ]
+    ],
+    "PERRETTI": [
+        [
+            "4O - Scienze Motorie",
+            "4O - Discipline Sportive",
+            "4O - Fisica",
+            "4O - Filosofia / Storia",
+            "4O - Italiano",
+            ""
+        ],
+        [
+            "2D - Scienze Motorie",
+            "2D - Scienze Motorie",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "3O - Scienze Motorie",
+            "3O - Discipline Sportive",
+            "3O - Matematica / Fisica",
+            "3O - Matematica / Fisica",
+            "3O - Matematica / Fisica",
+            ""
+        ],
+        [
+            "1O - Scienze Motorie",
+            "D - Disposizione",
+            "D - Disposizione",
+            "R - Ricevimenti",
+            "",
+            ""
+        ],
+        [
+            "1O - Discipline Sportive",
+            "1O - Discipline Sportive",
+            "1O - Scienze Motorie",
+            "1O - Scienze Motorie",
+            "1O - Scienze Motorie",
+            "",
+            "",
+            ""
+        ]
+    ],
+    "RENNENKAMFF": [
+        [
+            "",
+            "2E - English Conversation",
+            "1I - English Conversation",
+            "2S - English Conversation",
+            "",
+            ""
+        ],
+        [
+            "2E - English Conversation",
+            "1I - English Conversation",
+            "R - Ricevimenti",
+            "",
+            "2E - English Conversation",
+            ""
+        ],
+        [
+            "1I - English Conversation",
+            "2E - English Conversation",
+            "2S - English Conversation",
+            "",
+            "",
+            ""
+        ],
+        [
+            "",
+            "",
+            "",
+            "2E - English Conversation",
+            "2E - English Conversation",
+            "2S - English Conversation"
+        ],
+        [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ]
+    ],
+    "RIENZO": [
+        [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "",
+            "",
+            "1L - English Conversation",
+            "R - Ricevimenti",
+            "3I - English Conversation",
+            "2E - English Conversation"
+        ],
+        [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "",
+            "",
+            "1L - Geography",
+            "2OS - English Conversation",
+            "2S - Scienze",
+            "1I - English Conversation"
+        ],
+        [
+            "",
+            "",
+            "",
+            "2S - English Conversation",
+            "3L - English Conversation",
+            "1I - Geography",
+            "5I - English Conversation",
+            "5L - English Conversation"
+        ]
+    ],
+    "SANTORELLI": [
+        [
+            "5O - Matematica",
+            "5O - Matematica",
+            "4E - Fisica",
+            "",
+            "3D - Matematica / Fisica",
+            "3D - Matematica / Fisica"
+        ],
+        [
+            "",
+            "4E - Fisica",
+            "4B - Matematica",
+            "5O - Matematica",
+            "R - Ricevimenti",
+            "3D - Matematica / Fisica"
+        ],
+        [
+            "",
+            "",
+            "",
+            "5O - Matematica",
+            "3D - Matematica / Fisica",
+            "3D - Matematica / Fisica"
+        ],
+        [
+            "",
+            "",
+            "4E - Fisica",
+            "3D - Matematica / Fisica",
+            "4B - Matematica",
+            "4B - Matematica"
+        ],
+        [
+            "",
+            "",
+            "3D - Matematica / Fisica",
+            "",
+            "4B - Fisica",
+            "",
+            "",
+            ""
+        ]
+    ],
+    "SANTORIELLO": [
+        [
+            "4B - Fisica",
+            "R - Ricevimenti",
+            "5L - Matematica",
+            "4C - Matematica / Fisica",
+            "3S - Matematica",
+            "3S - Matematica"
+        ],
+        [
+            "",
+            "",
+            "",
+            "P - Pagamento",
+            "4C - Matematica / Fisica",
+            "4C - Matematica / Fisica"
+        ],
+        [
+            "",
+            "3S - Matematica",
+            "P - Pagamento",
+            "4B - Fisica",
+            "4C - Matematica / Fisica",
+            "4C - Matematica / Fisica"
+        ],
+        [
+            "5L - Matematica",
+            "4C - Matematica / Fisica",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "5L - Mathematics",
+            "5L - Matematica",
+            "4C - Matematica / Fisica",
+            "3S - Matematica",
+            "",
+            "4B - Fisica",
+            "",
+            ""
+        ]
+    ],
+    "SCALI": [
+        [
+            "",
+            "2B - Matematica / Fisica",
+            "2B - Matematica / Fisica",
+            "3B - Matematica / Fisica",
+            "3B - Matematica / Fisica",
+            "R - Ricevimenti"
+        ],
+        [
+            "",
+            "",
+            "3B - Matematica / Fisica",
+            "3B - Matematica / Fisica",
+            "2B - Matematica / Fisica",
+            ""
+        ],
+        [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "",
+            "2B - Matematica / Fisica",
+            "2B - Matematica / Fisica",
+            "3B - Matematica / Fisica",
+            "3B - Matematica / Fisica",
+            ""
+        ],
+        [
+            "",
+            "3B - Matematica / Fisica",
+            "2B - Matematica / Fisica",
+            "2B - Matematica / Fisica",
+            "",
+            "",
+            "",
+            ""
+        ]
+    ],
+    "SCARPINI": [
+        [
+            "",
+            "",
+            "5E - Italiano / Latino",
+            "5E - Italiano / Latino",
+            "",
+            "4E - Italiano / Latino"
+        ],
+        [
+            "5E - Italiano / Latino",
+            "3E - Italiano",
+            "R - Ricevimenti",
+            "",
+            "4E - Italiano / Latino",
+            ""
+        ],
+        [
+            "",
+            "",
+            "",
+            "",
+            "5E - Italiano / Latino",
+            "4E - Italiano / Latino"
+        ],
+        [
+            "3E - Italiano",
+            "3E - Italiano",
+            "5E - Italiano / Latino",
+            "4E - Italiano / Latino",
+            "4E - Italiano / Latino",
+            ""
+        ],
+        [
+            "4E - Italiano / Latino",
+            "4E - Italiano / Latino",
+            "3E - Italiano",
+            "",
+            "5E - Italiano / Latino",
+            "5E - Italiano / Latino",
+            "",
+            ""
+        ]
+    ],
+    "SELIS": [
+        [
+            "2I - Italiano / Latino",
+            "2I - Italiano / Latino",
+            "4I - Italiano / Latino",
+            "",
+            "",
+            ""
+        ],
+        [
+            "",
+            "",
+            "2I - Italiano / Latino",
+            "2I - Italiano / Latino",
+            "4I - Italiano / Latino",
+            "4I - Italiano / Latino"
+        ],
+        [
+            "",
+            "",
+            "",
+            "2I - Italiano / Latino",
+            "4I - Italiano / Latino",
+            "4I - Italiano / Latino"
+        ],
+        [
+            "4I - Italiano / Latino",
+            "4I - Italiano / Latino",
+            "2I - Italiano / Latino",
+            "2I - Italiano / Latino",
+            "R - Ricevimenti",
+            ""
+        ],
+        [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ]
+    ],
+    "SGUERRI": [
+        [
+            "1E - Italiano / Latino",
+            "2O - Italiano",
+            "4B - Italiano",
+            "1B - GeoStoria",
+            "",
+            ""
+        ],
+        [
+            "1B - GeoStoria",
+            "",
+            "1E - Italiano / Latino",
+            "1E - Italiano / Latino",
+            "4B - Italiano",
+            "4B - Italiano"
+        ],
+        [
+            "1E - Italiano / Latino",
+            "1E - Italiano / Latino",
+            "4B - Italiano",
+            "",
+            "",
+            ""
+        ],
+        [
+            "2O - Italiano",
+            "2O - Italiano",
+            "R - Ricevimenti",
+            "",
+            "",
+            ""
+        ],
+        [
+            "1E - Italiano / Latino",
+            "1E - Italiano / Latino",
+            "2O - Italiano",
+            "",
+            "1B - GeoStoria",
+            "",
+            "",
+            ""
+        ]
+    ],
+    "SILVESTRI": [
+        [
+            "",
+            "",
+            "R - Ricevimenti",
+            "3I - Scienze Naturali",
+            "5S - Scienze Naturali",
+            "3F"
+        ],
+        [
+            "1L - Scienze Naturali",
+            "3I - Scienze Naturali",
+            "5L - Scienze Naturali",
+            "",
+            "",
+            ""
+        ],
+        [
+            "2S - Scienze Naturali",
+            "3I - Scienze Naturali",
+            "",
+            "3F - Scienze Naturali",
+            "",
+            ""
+        ],
+        [
+            "",
+            "",
+            "1L - Geography",
+            "5S - Scienze Naturali",
+            "2S - Scienze Naturali",
+            "5L - Scienze Naturali"
+        ],
+        [
+            "5S - Scienze Naturali",
+            "D - Disposizione",
+            "",
+            "3F - Scienze Naturali",
+            "5L - Scienze Naturali",
+            "2S - Scienze Naturali",
+            "",
+            ""
+        ]
+    ],
+    "SODI": [
+        [
+            "",
+            "2OS - Scienze Motorie",
+            "R - Ricevimenti",
+            "D - Disposizione",
+            "",
+            ""
+        ],
+        [
+            "2OS - Scienze Motorie",
+            "2OS - Discipline Sportive",
+            "2OS - Discipline Sportive",
+            "2OS - Discipline Sportive",
+            "2OS - Discipline Sportive",
+            ""
+        ],
+        [
+            "1C - Scienze Motorie",
+            "1C - Scienze Motorie",
+            "D - Disposizione",
+            "",
+            "1L - Scienze Motorie",
+            "1L - Scienze Motorie"
+        ],
+        [
+            "1B - Scienze Motorie",
+            "1B - Scienze Motorie",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "",
+            "",
+            "",
+            "",
+            "3F - Scienze Motorie",
+            "3F - Scienze Motorie",
+            "3L - Scienze Motorie",
+            "3L - Scienze Motorie"
+        ]
+    ],
+    "TACCHI": [
+        [
+            "5E - Scienze Motorie",
+            "5E - Scienze Motorie",
+            "5D - Scienze Motorie",
+            "5D - Scienze Motorie",
+            "",
+            ""
+        ],
+        [
+            "",
+            "",
+            "",
+            "",
+            "4D - Scienze Motorie",
+            "4D - Scienze Motorie"
+        ],
+        [
+            "1D - Scienze Motorie",
+            "1D - Scienze Motorie",
+            "1E - Scienze Motorie",
+            "1E - Scienze Motorie",
+            "",
+            ""
+        ],
+        [
+            "R - Ricevimenti",
+            "",
+            "3E - Scienze Motorie",
+            "3E - Scienze Motorie",
+            "4F - Scienze Motorie",
+            "4F - Scienze Motorie"
+        ],
+        [
+            "",
+            "",
+            "2E - Scienze Motorie",
+            "2E - Scienze Motorie",
+            "4E - Scienze Motorie",
+            "4E - Scienze Motorie",
+            "",
+            ""
+        ]
+    ],
+    "TADDEI": [
+        [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "",
+            "R - Ricevimenti",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "2I - Mathematics",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "2I",
+            "2I - Physics",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ]
+    ],
+    "TESTA": [
+        [
+            "4F - Filosofia / Storia",
+            "",
+            "R - Ricevimenti",
+            "3S - Filosofia / Storia",
+            "5F - Filosofia / Storia",
+            "5F - Filosofia / Storia"
+        ],
+        [
+            "",
+            "",
+            "3S - Filosofia / Storia",
+            "4S - Filosofia / Storia",
+            "4F - Filosofia / Storia",
+            "4F - Filosofia / Storia"
+        ],
+        [
+            "4S - Filosofia / Storia",
+            "4F - Filosofia / Storia",
+            "5F - Filosofia / Storia",
+            "3S - Filosofia / Storia",
+            "",
+            ""
+        ],
+        [
+            "4S - Filosofia / Storia",
+            "5F - Filosofia / Storia",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "4F - Filosofia / Storia",
+            "4S - Filosofia / Storia",
+            "3S - Filosofia / Storia",
+            "",
+            "5F - Filosofia / Storia",
+            "",
+            "",
+            ""
+        ]
+    ],
+    "TOGNACCINI": [
+        [
+            "4D - Italiano / Latino",
+            "5D - Italiano / Latino",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "5B - Italiano",
+            "",
+            "4D - Italiano / Latino",
+            "4D - Italiano / Latino",
+            "5D - Italiano / Latino",
+            "5D - Italiano / Latino"
+        ],
+        [
+            "4D - Italiano / Latino",
+            "4D - Italiano / Latino",
+            "",
+            "5D",
+            "R - Ricevimenti",
+            "5B - Italiano"
+        ],
+        [
+            "",
+            "",
+            "5D - Italiano / Latino",
+            "5D - Italiano / Latino",
+            "",
+            ""
+        ],
+        [
+            "4D - Italiano / Latino",
+            "4D - Italiano / Latino",
+            "5D - Italiano / Latino",
+            "5B - Italiano",
+            "5B - Italiano",
+            "",
+            "",
+            ""
+        ]
+    ],
+    "TOPPINI": [
+        [
+            "2D - IRC",
+            "4C - IRC",
+            "R - Ricevimenti",
+            "1D - IRC",
+            "2B - IRC",
+            "3C - IRC"
+        ],
+        [
+            "",
+            "",
+            "",
+            "",
+            "5B - IRC",
+            "4E - IRC"
+        ],
+        [
+            "3B - IRC",
+            "3D - IRC",
+            "5D - IRC",
+            "4D - IRC",
+            "",
+            ""
+        ],
+        [
+            "2C - IRC",
+            "5E - IRC",
+            "4B - IRC",
+            "",
+            "",
+            ""
+        ],
+        [
+            "1B - IRC",
+            "2E - IRC",
+            "1C - IRC",
+            "",
+            "",
+            "4F - IRC",
+            "",
+            ""
+        ]
+    ],
+    "TOZZI": [
+        [
+            "",
+            "",
+            "D - Disposizione",
+            "3C - Scienze Naturali",
+            "4B - Scienze Naturali",
+            "1E - Potenziamento Scienze"
+        ],
+        [
+            "3B - Scienze Naturali",
+            "5B - Scienze Naturali",
+            "4C - Scienze Naturali",
+            "",
+            "",
+            ""
+        ],
+        [
+            "",
+            "4C - Scienze Naturali",
+            "2B - Scienze Naturali",
+            "",
+            "D - Disposizione",
+            "4B - Scienze Naturali"
+        ],
+        [
+            "",
+            "4B - Scienze Naturali",
+            "3B - Scienze Naturali",
+            "5B - Scienze Naturali",
+            "R - Ricevimenti",
+            "3C - Scienze Naturali"
+        ],
+        [
+            "2B - Scienze Naturali",
+            "",
+            "3C - Scienze Naturali",
+            "4C - Scienze Naturali",
+            "3B - Scienze Naturali",
+            "5B - Scienze Naturali",
+            "",
+            ""
+        ]
+    ],
+    "ULIVIERI": [
+        [
+            "",
+            "3L - Matematica / Fisica",
+            "3I - Matematica",
+            "R - Ricevimenti",
+            "5D - Matematica / Fisica",
+            ""
+        ],
+        [
+            "3L - Physics",
+            "3L - Mathematics",
+            "5D - Matematica / Fisica",
+            "5D - Matematica / Fisica",
+            "",
+            ""
+        ],
+        [
+            "",
+            "",
+            "P - Pagamento",
+            "3L - Matematica / Fisica",
+            "5D - Matematica / Fisica",
+            "5D - Matematica / Fisica"
+        ],
+        [
+            "",
+            "5D - Matematica / Fisica",
+            "3I - Mathematics",
+            "3I - Mathematics",
+            "3L - Matematica / Fisica",
+            "3L - Matematica / Fisica"
+        ],
+        [
+            "",
+            "",
+            "3I - Matematica",
+            "5D - Matematica / Fisica",
+            "P - Pagamento",
+            "3L - Matematica / Fisica",
+            "",
+            ""
+        ]
+    ],
+    "VALENTINI": [
+        [
+            "1C - Matematica / Fisica",
+            "1O - Matematica / Fisica",
+            "1O - Matematica / Fisica",
+            "5L - Fisica",
+            "",
+            ""
+        ],
+        [
+            "C - Collaborazione",
+            "",
+            "1O - Matematica / Fisica",
+            "5L - Fisica",
+            "1C - Matematica / Fisica",
+            "1C - Matematica / Fisica"
+        ],
+        [
+            "",
+            "",
+            "1C - Matematica / Fisica",
+            "1O - Matematica / Fisica",
+            "1O - Matematica / Fisica",
+            ""
+        ],
+        [
+            "",
+            "",
+            "",
+            "1C - Matematica / Fisica",
+            "1O - Matematica / Fisica",
+            "1O - Matematica / Fisica"
+        ],
+        [
+            "",
+            "",
+            "R - Ricevimenti",
+            "",
+            "1C - Matematica / Fisica",
+            "1C - Matematica / Fisica",
+            "5L - Physics",
+            ""
+        ]
+    ],
+    "VANNINI ANG": [
+        [
+            "2O - Scienze Motorie",
+            "R - Ricevimenti",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "2O - Scienze Motorie",
+            "2O - Discipline Sportive",
+            "2O - Discipline Sportive",
+            "2O - Discipline Sportive",
+            "2O - Discipline Sportive",
+            ""
+        ],
+        [
+            "5S - Scienze Motorie",
+            "5S - Discipline Sportive",
+            "5S - Discipline Sportive",
+            "5S - Discipline Sportive",
+            "5S - Discipline Sportive",
+            ""
+        ],
+        [
+            "5O - Scienze Motorie",
+            "5O - Discipline Sportive",
+            "5O - Discipline Sportive",
+            "5O - Discipline Sportive",
+            "5O - Discipline Sportive",
+            ""
+        ],
+        [
+            "5F - Scienze Motorie",
+            "5F - Scienze Motorie",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ]
+    ],
+    "VANNINI ANI": [
+        [
+            "",
+            "1C - Italiano",
+            "1C - Italiano",
+            "5S - Italiano",
+            "3I - Italiano / Latino",
+            "3I - Italiano / Latino"
+        ],
+        [
+            "1C - Italiano",
+            "",
+            "3I - Italiano / Latino",
+            "3I - Italiano / Latino",
+            "3E - Latino",
+            "3E - Latino"
+        ],
+        [
+            "",
+            "",
+            "3I - Italiano / Latino",
+            "",
+            "",
+            ""
+        ],
+        [
+            "",
+            "",
+            "1C - Italiano",
+            "R - Ricevimenti",
+            "5S - Italiano",
+            "5S - Italiano"
+        ],
+        [
+            "3E - Latino",
+            "5S - Italiano",
+            "P - Pagamento",
+            "3I - Italiano / Latino",
+            "3I - Italiano / Latino",
+            "",
+            "",
+            ""
+        ]
+    ],
+    "VANNONI": [
+        [
+            "4S - Scienze Motorie",
+            "4S - Discipline Sportive",
+            "4S",
+            "4S",
+            "4S",
+            ""
+        ],
+        [
+            "2S - Scienze Motorie",
+            "2S - Discipline Sportive",
+            "2S",
+            "2S",
+            "2S",
+            ""
+        ],
+        [
+            "C - Collaborazione",
+            "C - Collaborazione",
+            "R - Ricevimenti",
+            "",
+            "",
+            ""
+        ],
+        [
+            "3S - Scienze Motorie",
+            "3S - Discipline Sportive",
+            "3S",
+            "3S",
+            "3S",
+            ""
+        ],
+        [
+            "2S",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ]
+    ],
+    "VANNOZZI": [
+        [
+            "1L - Italiano/GeoStoria",
+            "1L - Italiano/GeoStoria",
+            "2L - Geography",
+            "",
+            "2L - Latino",
+            "2L - Latino"
+        ],
+        [
+            "",
+            "",
+            "R - Ricevimenti",
+            "1L - Italiano/GeoStoria",
+            "2L - Potenziamento Latino",
+            "2L - GeoStoria"
+        ],
+        [
+            "1L - Italiano/GeoStoria",
+            "1L - Italiano/GeoStoria",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "2L - Latino",
+            "2L - GeoStoria",
+            "",
+            "1L - Italiano/GeoStoria",
+            "1L - Italiano/GeoStoria",
+            ""
+        ],
+        [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ]
+    ],
+    "VECCHI": [
+        [
+            "1B - Disegno / Storia Arte",
+            "C - Collaborazione",
+            "C - Collaborazione",
+            "C - Collaborazione",
+            "4D - Disegno / Storia Arte",
+            ""
+        ],
+        [
+            "5D - Disegno / Storia Arte",
+            "3D - Disegno / Storia Arte",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "C - Collaborazione",
+            "2D - Disegno / Storia Arte",
+            "",
+            "",
+            "",
+            ""
+        ],
+        [
+            "5D - Disegno / Storia Arte",
+            "4D - Disegno / Storia Arte",
+            "C - Collaborazione",
+            "1B - Disegno / Storia Arte",
+            "",
+            ""
+        ],
+        [
+            "C - Collaborazione",
+            "C - Collaborazione",
+            "R - Ricevimenti",
+            "C - Collaborazione",
+            "2D - Disegno / Storia Arte",
+            "3D - Disegno / Storia Arte",
+            "",
+            ""
+        ]
+    ],
+    "VITI": [
+        [
+            "",
+            "",
+            "",
+            "3F - Matematica / Fisica",
+            "3F - Matematica / Fisica",
+            "3E - Fisica"
+        ],
+        [
+            "4D - Matematica / Fisica",
+            "4D - Matematica / Fisica",
+            "3F - Matematica / Fisica",
+            "R - Ricevimenti",
+            "",
+            ""
+        ],
+        [
+            "",
+            "",
+            "4D - Fisica",
+            "3E - Fisica",
+            "3F - Matematica / Fisica",
+            "3F - Matematica / Fisica"
+        ],
+        [
+            "",
+            "",
+            "",
+            "3F - Matematica / Fisica",
+            "4D - Matematica / Fisica",
+            "4D - Matematica / Fisica"
+        ],
+        [
+            "",
+            "3F - Matematica / Fisica",
+            "C - Collaborazione",
+            "3E - Fisica",
+            "4D - Matematica / Fisica",
+            "4D - Matematica / Fisica",
+            "",
+            ""
+        ]
+    ]
+}
 
-	const classesTimetables = {};
+    
+    const classesTimetables = {};
 
 	const timetableTimeSlots = [
 		"8:05-9:00",
@@ -612,7 +3698,7 @@
 					if (
 						[
 							"",
-							"R - Ricevimento",
+							"R - Ricevimenti",
 							"P - Pagamento",
 							"R",
 							"P",
@@ -622,7 +3708,7 @@
 
 					if (
 						className === "C" ||
-						className === "C - Collaborazione in Presidenza"
+						className === "C - Collaborazione"
 					) {
 						className = "Presidenza";
 					}
@@ -641,32 +3727,42 @@
 						console.log("Error");
 					}
 
-					// Temporary fix for avoiding saturdays
-					if (day > 4) continue;
+                    if (className.includes("/")) {
+                        console.log(className)
+                        classNames = className.split("/");
+                        console.log(classNames);
+                    } else {
+                        classNames = [className];
+                    }
+                    for (let className of classNames) {                    
+                        className = className.trim();
+                        // Temporary fix for avoiding saturdays
+                        if (day > 4) continue;
 
-					if (className) {
-						// Check if class timetable already exists
-						if (!classesTimetables[className]) {
-							classesTimetables[className] = [[], [], [], [], []];
-						}
-						// Check if day specific class timetable is populated for enough hours
-						if (
-							classesTimetables[className][day].length <
-							period + 1
-						) {
-							// Add items at the end of the array until it reaches the required length
-							while (
-								classesTimetables[className][day].length <
-								period + 1
-							) {
-								classesTimetables[className][day].push([]);
-							}
-						}
-						// Finally, add the teacher's name at the correct period
-						classesTimetables[className][day][period].push(
-							`${teacher} - ${subject}`
-						);
-					}
+                        if (className) {
+                            // Check if class timetable already exists
+                            if (!classesTimetables[className]) {
+                                classesTimetables[className] = [[], [], [], [], []];
+                            }
+                            // Check if day specific class timetable is populated for enough hours
+                            if (
+                                classesTimetables[className][day].length <
+                                period + 1
+                            ) {
+                                // Add items at the end of the array until it reaches the required length
+                                while (
+                                    classesTimetables[className][day].length <
+                                    period + 1
+                                ) {
+                                    classesTimetables[className][day].push([]);
+                                }
+                            }
+                            // Finally, add the teacher's name at the correct period
+                            classesTimetables[className][day][period].push(
+                                `${teacher} - ${subject}`
+                            );
+                        }
+                    }
 				}
 			}
 		}
